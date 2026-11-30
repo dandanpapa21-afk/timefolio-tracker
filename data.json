@@ -1,7 +1,58 @@
 {
-  "updateTime": "2026-11-29 19:57:39",
-  "houseView": "이번 주 포트폴리오 내 유의미한 수급 이동이 관찰되지 않았습니다. 기존 핵심 포지션을 유지하며 다음 주 변동성을 대비합니다.",
-  "topStocks": [],
+  "updateTime": "2026-11-30 19:58:15",
+  "houseView": "당사는 최근 AI 모멘텀이 단순 하드웨어(반도체)를 넘어 **'전력 인프라'**와 실질적 수익이 창출되는 **'응용 소프트웨어 및 피지컬 AI'** 생태계로 확장되고 있다는 점에 주목하고 있습니다. \n\n이에 따라 데이터센터 증설의 최대 병목인 에너지 문제를 해결할 Bloom Energy와 함께, 독보적 모델 경쟁력 및 현금 창출력을 입증한 Anthropic, Meta, Bending Spoons, 그리고 자율주행과 로보틱스로 연결되는 Tesla로 포트폴리오의 무게중심을 기민하게 이동시켰습니다. \n\n결과적으로 당사는 시장의 유동성이 'AI 실질 수익화(Software/Physical AI)'와 '에너지 병목 해소(Power Infra)'라는 차세대 주도 섹터로 집중될 것으로 확신하며, 철저한 밸류체인 확장을 통해 압도적인 알파(Alpha)를 창출해 나갈 계획입니다.",
+  "topStocks": [
+    {
+      "stock": "Tesla Inc",
+      "count": 1,
+      "etfs": [
+        "TIME 미국나스닥"
+      ],
+      "maxImpact": 63.03,
+      "type": "증가",
+      "isHousePick": false
+    },
+    {
+      "stock": "Meta Platforms Inc",
+      "count": 1,
+      "etfs": [
+        "TIME 미국나스닥"
+      ],
+      "maxImpact": 20.460000000000015,
+      "type": "증가",
+      "isHousePick": false
+    },
+    {
+      "stock": "Anthropic PBC",
+      "count": 1,
+      "etfs": [
+        "TIME 미국나스닥"
+      ],
+      "maxImpact": 19.139999999999997,
+      "type": "증가",
+      "isHousePick": false
+    },
+    {
+      "stock": "Bloom Energy Corp",
+      "count": 1,
+      "etfs": [
+        "TIME 미국나스닥"
+      ],
+      "maxImpact": 18.48,
+      "type": "증가",
+      "isHousePick": false
+    },
+    {
+      "stock": "Bending Spoons SpA",
+      "count": 1,
+      "etfs": [
+        "TIME 미국나스닥"
+      ],
+      "maxImpact": 9.570000000000004,
+      "type": "증가",
+      "isHousePick": false
+    }
+  ],
   "etfs": [
     {
       "name": "TIME 코스피",
@@ -12,7 +63,7 @@
         "삼성SDI",
         "셀트리온"
       ],
-      "strategy": "반도체 대형주 중심의 글로벌 AI 메모리 수요 폭증과 바이오·2차전지의 낙폭 과대 반등 국면에 집중하여 외국인 패시브 및 액티브 자금 유입을 극대화하는 바벨 전략을 구사했습니다."
+      "strategy": "AI 반도체 슈퍼사이클의 중심에 있는 메모리 투톱에 압도적으로 집중하면서, 바닥을 통과 중인 2차전지 및 바이오 대장주를 선별 편입해 코스피 지수 대비 강력한 리바운드 모멘텀을 타겟팅하고 있습니다."
     },
     {
       "name": "TIME 코리아배당",
@@ -23,7 +74,7 @@
         "삼성전자우",
         "메리츠금융지주"
       ],
-      "strategy": "기업 밸류업 프로그램 모멘텀 속 자본 효율성과 주주환원 여력이 검증된 고배당 금융지주와 실적 턴어라운드 기반의 배당 매력을 보유한 대형 IT를 결합해 하방 경직성 확보와 배당 프리미엄을 동시에 추구했습니다."
+      "strategy": "단순 고배당주에 머무는 기존 배당 ETF와 차별화하여, 메리츠금융 등 강력한 '밸류업(자사주 매입·소각)' 금융주와 SK하이닉스 같은 '이익 성장형' 대형주를 융합해 배당 수익과 자본 차익을 동시에 추구하는 토탈리턴(Total Return) 전략입니다."
     },
     {
       "name": "TIME 코스닥",
@@ -34,18 +85,229 @@
         "심텍",
         "알테오젠"
       ],
-      "strategy": "휴머노이드 및 스마트팩토리 상용화 가속에 따른 피어그룹 낙수효과(로봇)와 블록버스터급 기술수출 모멘텀(알테오젠) 등 코스닥 내 고멀티플·신성장 주도 섹터로의 수급 쏠림을 적극 공략했습니다."
+      "strategy": "기존 지수를 왜곡하던 2차전지 의존도를 덜어내고, 차세대 주도 섹터인 '피지컬 AI(로봇)'와 글로벌 플랫폼 기술수출 역량을 입증한 바이오·반도체 소부장에 공격적으로 비중을 실어 지수 대비 확실한 알파를 창출하는 성장주 압축 전략입니다."
     },
     {
       "name": "TIME 미국나스닥",
-      "changes": [],
+      "changes": [
+        {
+          "stock": "Tesla Inc",
+          "type": "증가",
+          "weightChange": "+1.91%p",
+          "impactScore": 63.03,
+          "subdetail": "+25주 매수",
+          "qtyChange": 25,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "자율주행(FSD) 고도화 및 로보택시, 에너지 저장장치(ESS) 사업의 가파른 성장에 따른 밸류에이션 리레이팅 기대감으로 비중을 확대했습니다.",
+          "sector": "자동차",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Advanced Micro Devices Inc",
+          "type": "축소",
+          "weightChange": "-1.55%p",
+          "impactScore": 51.15000000000002,
+          "subdetail": "19주 매도",
+          "qtyChange": 19,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "반도체",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Meta Platforms Inc",
+          "type": "증가",
+          "weightChange": "+0.62%p",
+          "impactScore": 20.460000000000015,
+          "subdetail": "+5주 매수",
+          "qtyChange": 5,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "자체 AI 모델(Llama)을 통한 맞춤형 디지털 광고 효율 극대화와 인프라 비용 절감으로 실적 개선세가 뚜렷해 비중을 확대했습니다.",
+          "sector": "인터넷",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Anthropic PBC",
+          "type": "증가",
+          "weightChange": "+0.58%p",
+          "impactScore": 19.139999999999997,
+          "subdetail": "+35주 매수",
+          "qtyChange": 35,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "생성형 AI 모델 '클로드(Claude)'의 뛰어난 기술 경쟁력과 엔터프라이즈 시장 침투력 확대를 높게 평가해 투자를 확대했습니다.",
+          "sector": "소프트웨어",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Bloom Energy Corp",
+          "type": "증가",
+          "weightChange": "+0.56%p",
+          "impactScore": 18.48,
+          "subdetail": "+18주 매수",
+          "qtyChange": 18,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "AI 데이터센터 급증으로 인한 전력 부족 문제를 해결할 핵심 대안으로 고효율 고체산화물 연료전지(SOFC) 수요가 급증해 비중을 확대했습니다.",
+          "sector": "에너지",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Dell Technologies Inc",
+          "type": "축소",
+          "weightChange": "-0.54%p",
+          "impactScore": 17.82,
+          "subdetail": "9주 매도",
+          "qtyChange": 9,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "하드웨어",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Bending Spoons SpA",
+          "type": "증가",
+          "weightChange": "+0.29%p",
+          "impactScore": 9.570000000000004,
+          "subdetail": "+31주 매수",
+          "qtyChange": 31,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "우량 모바일 앱 인수합병(M&A) 전략을 통한 안정적인 현금흐름 창출 능력과 향후 IPO 기대감으로 투자를 확대했습니다.",
+          "sector": "소프트웨어",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Apple Inc",
+          "type": "축소",
+          "weightChange": "-0.15%p",
+          "impactScore": 4.950000000000005,
+          "subdetail": "2주 매도",
+          "qtyChange": 2,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "하드웨어",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Alphabet Inc",
+          "type": "축소",
+          "weightChange": "-0.11%p",
+          "impactScore": 3.6299999999999666,
+          "subdetail": "2주 매도",
+          "qtyChange": 2,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "인터넷",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Amazon.com Inc",
+          "type": "축소",
+          "weightChange": "-0.10%p",
+          "impactScore": 3.300000000000003,
+          "subdetail": "2주 매도",
+          "qtyChange": 2,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "이커머스",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "NVIDIA Corp",
+          "type": "축소",
+          "weightChange": "-0.09%p",
+          "impactScore": 2.970000000000016,
+          "subdetail": "3주 매도",
+          "qtyChange": 3,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "반도체",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Microsoft Corp",
+          "type": "축소",
+          "weightChange": "-0.09%p",
+          "impactScore": 2.9699999999999935,
+          "subdetail": "1주 매도",
+          "qtyChange": 1,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "소프트웨어",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Seagate Technology Holdings PLC",
+          "type": "축소",
+          "weightChange": "-0.09%p",
+          "impactScore": 2.9699999999999935,
+          "subdetail": "1주 매도",
+          "qtyChange": 1,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "하드웨어",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Space Exploration Technologies Corp",
+          "type": "축소",
+          "weightChange": "-0.08%p",
+          "impactScore": 2.640000000000007,
+          "subdetail": "3주 매도",
+          "qtyChange": 3,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "우주항공",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Palo Alto Networks Inc",
+          "type": "축소",
+          "weightChange": "-0.08%p",
+          "impactScore": 2.6399999999999957,
+          "subdetail": "1주 매도",
+          "qtyChange": 1,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "보안",
+          "etfCount": 1,
+          "isHousePick": false
+        }
+      ],
       "topHoldings": [
         "Apple Inc",
         "Microsoft Corp",
         "Amazon.com Inc",
         "Alphabet Inc"
       ],
-      "strategy": "AI 인프라 및 클라우드 투자 확대가 실질적 잉여현금흐름(FCF)과 수익성으로 증명되는 초대형 매그니피센트 빅테크 중심의 쏠림 현상에 밀착 대응해 시장 초과 수익을 방어 및 견인했습니다."
+      "strategy": "변동성이 큰 중소형 테크주를 배제하고, 막대한 잉여현금흐름(FCF)과 AI 인프라 장악력을 바탕으로 실질적인 현금화를 이뤄내는 최상위 빅테크 4사에 집중 베팅하여 지수 대비 하방 경직성과 상방 탄력을 동시에 확보했습니다."
     },
     {
       "name": "TIME K컬처",
@@ -56,11 +318,525 @@
         "와이지엔터테인먼트",
         "에스엠"
       ],
-      "strategy": "주요 아티스트 월드투어 재개와 음원·공연 매출 정상화, 글로벌 OTT향 K-콘텐츠 라이브러리 가치 재평가에 따른 밸류에이션 리레이팅 국면을 선점하는 회복 테마에 집중했습니다."
+      "strategy": "단기 흥행 리스크가 큰 개별 콘텐츠 제작사보다 글로벌 IP 파워와 저작권 수익을 독점하는 대형 기획사 및 제작 밸류체인 턴어라운드 기업에 집중하여, 엔터·미디어 업황 바닥 통과에 따른 리레이팅 모멘텀을 정조준하고 있습니다."
     }
   ],
-  "allChanges": [],
-  "reportType": "주간",
-  "sectorFlow": {},
-  "dailyReportHtml": "<div class=\"report-section-title\" style=\"color:var(--accent-blue); font-weight:800;\">📅 주간 종합 시황 리포트</div><div class=\"report-house-view\" style=\"margin-top:10px;\">이번 주 포트폴리오 내 유의미한 수급 이동이 관찰되지 않았습니다. 기존 핵심 포지션을 유지하며 다음 주 변동성을 대비합니다.</div>"
+  "allChanges": [
+    {
+      "stock": "Apple Inc",
+      "type": "축소",
+      "weightChange": "-0.15%p",
+      "impactScore": 4.950000000000005,
+      "subdetail": "2주 매도",
+      "qtyChange": 2,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "하드웨어",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Microsoft Corp",
+      "type": "축소",
+      "weightChange": "-0.09%p",
+      "impactScore": 2.9699999999999935,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "소프트웨어",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Amazon.com Inc",
+      "type": "축소",
+      "weightChange": "-0.10%p",
+      "impactScore": 3.300000000000003,
+      "subdetail": "2주 매도",
+      "qtyChange": 2,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "이커머스",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Alphabet Inc",
+      "type": "축소",
+      "weightChange": "-0.11%p",
+      "impactScore": 3.6299999999999666,
+      "subdetail": "2주 매도",
+      "qtyChange": 2,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "인터넷",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Tesla Inc",
+      "type": "증가",
+      "weightChange": "+1.91%p",
+      "impactScore": 63.03,
+      "subdetail": "+25주 매수",
+      "qtyChange": 25,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "자율주행(FSD) 고도화 및 로보택시, 에너지 저장장치(ESS) 사업의 가파른 성장에 따른 밸류에이션 리레이팅 기대감으로 비중을 확대했습니다.",
+      "sector": "자동차",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Meta Platforms Inc",
+      "type": "증가",
+      "weightChange": "+0.62%p",
+      "impactScore": 20.460000000000015,
+      "subdetail": "+5주 매수",
+      "qtyChange": 5,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "자체 AI 모델(Llama)을 통한 맞춤형 디지털 광고 효율 극대화와 인프라 비용 절감으로 실적 개선세가 뚜렷해 비중을 확대했습니다.",
+      "sector": "인터넷",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "NVIDIA Corp",
+      "type": "축소",
+      "weightChange": "-0.09%p",
+      "impactScore": 2.970000000000016,
+      "subdetail": "3주 매도",
+      "qtyChange": 3,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "반도체",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Advanced Micro Devices Inc",
+      "type": "축소",
+      "weightChange": "-1.55%p",
+      "impactScore": 51.15000000000002,
+      "subdetail": "19주 매도",
+      "qtyChange": 19,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "반도체",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Bloom Energy Corp",
+      "type": "증가",
+      "weightChange": "+0.56%p",
+      "impactScore": 18.48,
+      "subdetail": "+18주 매수",
+      "qtyChange": 18,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "AI 데이터센터 급증으로 인한 전력 부족 문제를 해결할 핵심 대안으로 고효율 고체산화물 연료전지(SOFC) 수요가 급증해 비중을 확대했습니다.",
+      "sector": "에너지",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Palo Alto Networks Inc",
+      "type": "축소",
+      "weightChange": "-0.08%p",
+      "impactScore": 2.6399999999999957,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "보안",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Space Exploration Technologies Corp",
+      "type": "축소",
+      "weightChange": "-0.08%p",
+      "impactScore": 2.640000000000007,
+      "subdetail": "3주 매도",
+      "qtyChange": 3,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "우주항공",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "QUALCOMM Inc",
+      "type": "축소",
+      "weightChange": "-0.07%p",
+      "impactScore": 2.3099999999999974,
+      "subdetail": "2주 매도",
+      "qtyChange": 2,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Broadcom Inc",
+      "type": "축소",
+      "weightChange": "-0.06%p",
+      "impactScore": 1.9799999999999995,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Palantir Technologies Inc",
+      "type": "축소",
+      "weightChange": "-0.06%p",
+      "impactScore": 1.9800000000000109,
+      "subdetail": "2주 매도",
+      "qtyChange": 2,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Texas Instruments Inc",
+      "type": "축소",
+      "weightChange": "-0.06%p",
+      "impactScore": 1.9799999999999995,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Crowdstrike Holdings Inc",
+      "type": "축소",
+      "weightChange": "-0.05%p",
+      "impactScore": 1.64999999999999,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Intel Corp",
+      "type": "축소",
+      "weightChange": "-0.04%p",
+      "impactScore": 1.3200000000000034,
+      "subdetail": "3주 매도",
+      "qtyChange": 3,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "SK hynix Inc",
+      "type": "축소",
+      "weightChange": "-0.04%p",
+      "impactScore": 1.3200000000000034,
+      "subdetail": "2주 매도",
+      "qtyChange": 2,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Xcel Energy Inc",
+      "type": "축소",
+      "weightChange": "-0.04%p",
+      "impactScore": 1.3200000000000034,
+      "subdetail": "2주 매도",
+      "qtyChange": 2,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Anthropic PBC",
+      "type": "증가",
+      "weightChange": "+0.58%p",
+      "impactScore": 19.139999999999997,
+      "subdetail": "+35주 매수",
+      "qtyChange": 35,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "생성형 AI 모델 '클로드(Claude)'의 뛰어난 기술 경쟁력과 엔터프라이즈 시장 침투력 확대를 높게 평가해 투자를 확대했습니다.",
+      "sector": "소프트웨어",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "NextEra Energy Inc",
+      "type": "축소",
+      "weightChange": "-0.01%p",
+      "impactScore": 0.329999999999998,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Arista Networks Inc",
+      "type": "축소",
+      "weightChange": "-0.04%p",
+      "impactScore": 1.319999999999992,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Seagate Technology Holdings PLC",
+      "type": "축소",
+      "weightChange": "-0.09%p",
+      "impactScore": 2.9699999999999935,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "하드웨어",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "KLA Corp",
+      "type": "축소",
+      "weightChange": "-0.02%p",
+      "impactScore": 0.6600000000000017,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Quantinuum Inc",
+      "type": "축소",
+      "weightChange": "-0.02%p",
+      "impactScore": 0.6600000000000017,
+      "subdetail": "3주 매도",
+      "qtyChange": 3,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Bending Spoons SpA",
+      "type": "증가",
+      "weightChange": "+0.29%p",
+      "impactScore": 9.570000000000004,
+      "subdetail": "+31주 매수",
+      "qtyChange": 31,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "우량 모바일 앱 인수합병(M&A) 전략을 통한 안정적인 현금흐름 창출 능력과 향후 IPO 기대감으로 투자를 확대했습니다.",
+      "sector": "소프트웨어",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Cisco Systems Inc",
+      "type": "축소",
+      "weightChange": "-0.02%p",
+      "impactScore": 0.6600000000000017,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "IonQ Inc",
+      "type": "축소",
+      "weightChange": "-0.01%p",
+      "impactScore": 0.33000000000000085,
+      "subdetail": "3주 매도",
+      "qtyChange": 3,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Dell Technologies Inc",
+      "type": "축소",
+      "weightChange": "-0.54%p",
+      "impactScore": 17.82,
+      "subdetail": "9주 매도",
+      "qtyChange": 9,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "하드웨어",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "CoreWeave Inc",
+      "type": "축소",
+      "weightChange": "-0.02%p",
+      "impactScore": 0.6599999999999989,
+      "subdetail": "2주 매도",
+      "qtyChange": 2,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Sandisk Corp",
+      "type": "축소",
+      "weightChange": "-0.01%p",
+      "impactScore": 0.33000000000000085,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Marvell Technology Inc",
+      "type": "축소",
+      "weightChange": "-0.03%p",
+      "impactScore": 0.9899999999999998,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Coinbase Global Inc",
+      "type": "축소",
+      "weightChange": "-0.02%p",
+      "impactScore": 0.659999999999996,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Robinhood Markets Inc",
+      "type": "축소",
+      "weightChange": "-0.01%p",
+      "impactScore": 0.33000000000000085,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "",
+      "sector": "기타",
+      "etfCount": 1,
+      "isHousePick": false
+    }
+  ],
+  "reportType": "일일",
+  "sectorFlow": {
+    "자동차": {
+      "in": 63.03,
+      "out": 0
+    },
+    "반도체": {
+      "in": 0,
+      "out": 54.12000000000003
+    },
+    "인터넷": {
+      "in": 20.460000000000015,
+      "out": 3.6299999999999666
+    },
+    "소프트웨어": {
+      "in": 28.71,
+      "out": 2.9699999999999935
+    },
+    "에너지": {
+      "in": 18.48,
+      "out": 0
+    },
+    "하드웨어": {
+      "in": 0,
+      "out": 25.739999999999995
+    },
+    "이커머스": {
+      "in": 0,
+      "out": 3.300000000000003
+    },
+    "우주항공": {
+      "in": 0,
+      "out": 2.640000000000007
+    },
+    "보안": {
+      "in": 0,
+      "out": 2.6399999999999957
+    }
+  },
+  "dailyReportHtml": "<div class=\"report-section-title\" style=\"color:var(--accent-blue); font-weight:800;\">📊 일일 핵심 시황 리포트</div><div class=\"report-house-view\" style=\"margin-top:10px;\">당사는 최근 AI 모멘텀이 단순 하드웨어(반도체)를 넘어 **'전력 인프라'**와 실질적 수익이 창출되는 **'응용 소프트웨어 및 피지컬 AI'** 생태계로 확장되고 있다는 점에 주목하고 있습니다. \n\n이에 따라 데이터센터 증설의 최대 병목인 에너지 문제를 해결할 Bloom Energy와 함께, 독보적 모델 경쟁력 및 현금 창출력을 입증한 Anthropic, Meta, Bending Spoons, 그리고 자율주행과 로보틱스로 연결되는 Tesla로 포트폴리오의 무게중심을 기민하게 이동시켰습니다. \n\n결과적으로 당사는 시장의 유동성이 'AI 실질 수익화(Software/Physical AI)'와 '에너지 병목 해소(Power Infra)'라는 차세대 주도 섹터로 집중될 것으로 확신하며, 철저한 밸류체인 확장을 통해 압도적인 알파(Alpha)를 창출해 나갈 계획입니다.</div>"
 }
