@@ -1,28 +1,7 @@
 {
-  "updateTime": "2026-12-11 19:58:18",
-  "houseView": "당사는 최근 하드웨어 중심의 AI 랠리에서 한 발 나아가, AI 생태계 확장의 필수 불가결한 기반이자 방어적 성장을 겸비한 **‘사이버 보안 및 엔터프라이즈 네트워크 인프라’** 섹터로 유동성을 선제적으로 재배치하고 있습니다. \n\n글로벌 네트워크 및 보안 통합 솔루션의 리더인 시스코(Cisco)와 국내 독보적 보안 플랫폼인 안랩을 동시 편입한 것은, AI 도입 가속화에 따른 데이터 트래픽 폭증과 지정학적 안보 위협 속에서 구조적 수혜를 누릴 보안 밸류체인에 대한 강한 확신의 결과입니다. \n\n결론적으로 변동성 장세에 취약한 고밸류 모멘텀주를 덜어내고, 견고한 B2B 진입장벽과 실질적인 현금 흐름을 증명하고 있는 차세대 인프라·보안 섹터로 수급의 축을 이동시켜 절대 수익을 극대화하는 포지션 전략을 구사하고 있습니다.",
-  "topStocks": [
-    {
-      "stock": "Cisco Systems Inc",
-      "count": 1,
-      "etfs": [
-        "TIME 미국나스닥"
-      ],
-      "maxImpact": 17.820000000000007,
-      "type": "증가",
-      "isHousePick": false
-    },
-    {
-      "stock": "안랩",
-      "count": 1,
-      "etfs": [
-        "TIME 코스닥"
-      ],
-      "maxImpact": 12.540000000000015,
-      "type": "증가",
-      "isHousePick": false
-    }
-  ],
+  "updateTime": "2026-12-12 19:57:45",
+  "houseView": "이번 주 포트폴리오 내 유의미한 수급 이동이 관찰되지 않았습니다. 기존 핵심 포지션을 유지하며 다음 주 변동성을 대비합니다.",
+  "topStocks": [],
   "etfs": [
     {
       "name": "TIME 코스피",
@@ -33,7 +12,7 @@
         "KB금융",
         "삼성SDI"
       ],
-      "strategy": "반도체 양대 산맥(삼성전자·SK하이닉스) 중심의 AI 하드웨어 주도력에 베팅하는 동시에, 정부 밸류업 수혜가 기대되는 대표 금융주와 바닥권을 통과 중인 2차전지를 선별 압축해 매크로 전환기 지수 대비 초과 수익을 추구합니다."
+      "strategy": "글로벌 AI 인프라발 반도체(삼성전자·SK하이닉스) 수급 집중에 올라타는 동시에 밸류업 모멘텀의 금융주와 낙폭 과대 2차전지를 결합한 바벨 전략으로 지수 하방은 막고 상방 탄력을 극대화했습니다."
     },
     {
       "name": "TIME 코리아배당",
@@ -44,185 +23,29 @@
         "KB금융",
         "삼성전자우"
       ],
-      "strategy": "단순 고배당주의 방어적 한계를 넘어, 주주환원율이 극대화되는 금융 지주사와 AI 캐펙스(CAPEX) 확대로 실적 퀀텀점프가 기대되는 핵심 테크주를 병행 편입해 배당수익과 자본차익(Total Return)을 동시 공략합니다."
+      "strategy": "정부 주주환원 정책의 직접 수혜를 받는 고배당 금융지주로 강력한 하방 경직성을 확보하고, 역대급 현금흐름 개선이 예상되는 반도체 대표주를 적극 편입해 배당 수익률과 자본 차익을 동시에 거두는 전략에 집중했습니다."
     },
     {
       "name": "TIME 코스닥",
-      "changes": [
-        {
-          "stock": "리브스메드",
-          "type": "축소",
-          "weightChange": "-0.49%p",
-          "impactScore": 16.169999999999998,
-          "subdetail": "28주 매도",
-          "qtyChange": 28,
-          "etfName": "TIME 코스닥",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "헬스케어",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "스피어",
-          "type": "축소",
-          "weightChange": "-0.44%p",
-          "impactScore": 14.520000000000003,
-          "subdetail": "57주 매도",
-          "qtyChange": 57,
-          "etfName": "TIME 코스닥",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "엔터테인먼트",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "대한광통신",
-          "type": "축소",
-          "weightChange": "-0.42%p",
-          "impactScore": 13.860000000000008,
-          "subdetail": "87주 매도",
-          "qtyChange": 87,
-          "etfName": "TIME 코스닥",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "통신",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "안랩",
-          "type": "증가",
-          "weightChange": "+0.38%p",
-          "impactScore": 12.540000000000015,
-          "subdetail": "+1주 매수",
-          "qtyChange": 1,
-          "etfName": "TIME 코스닥",
-          "consecutiveDays": 1,
-          "aiReason": "사이버 보안 위협 증가에 따른 솔루션 수요 확대와 안정적인 실적 개선 기대감으로 비중을 확대함.",
-          "sector": "IT",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "삼현",
-          "type": "축소",
-          "weightChange": "+0.36%p",
-          "impactScore": 11.880000000000008,
-          "subdetail": "1주 매도",
-          "qtyChange": 1,
-          "etfName": "TIME 코스닥",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "자동차",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "엑스게이트",
-          "type": "축소",
-          "weightChange": "+0.02%p",
-          "impactScore": 0.6600000000000017,
-          "subdetail": "1주 매도",
-          "qtyChange": 1,
-          "etfName": "TIME 코스닥",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "IT",
-          "etfCount": 1,
-          "isHousePick": false
-        }
-      ],
+      "changes": [],
       "topHoldings": [
         "레인보우로보틱스",
         "안랩",
         "로보티즈",
         "에코프로"
       ],
-      "strategy": "2차전지 일변도의 벤치마크 편중에서 벗어나, 차세대 메가트렌드인 지능형 로봇(레인보우로보틱스·로보티즈)과 AI 보안을 오버웨이트함으로써 기술적 구조 변화의 초입에서 가파른 알파를 창출합니다."
+      "strategy": "대기업의 공정 자동화 및 피지컬 AI 투자 가속화로 급등한 로봇 섹터와 안보·보안 이슈에 따른 수급 쏠림을 집중 타격했으며, 2차전지 대표주의 단기 기술적 반등 수요를 적극 활용해 벤치마크 대비 높은 베타를 창출했습니다."
     },
     {
       "name": "TIME 미국나스닥",
-      "changes": [
-        {
-          "stock": "Tesla Inc",
-          "type": "축소",
-          "weightChange": "-0.62%p",
-          "impactScore": 20.460000000000015,
-          "subdetail": "7주 매도",
-          "qtyChange": 7,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "자동차",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "Cisco Systems Inc",
-          "type": "증가",
-          "weightChange": "+0.54%p",
-          "impactScore": 17.820000000000007,
-          "subdetail": "+22주 매수",
-          "qtyChange": 22,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 2,
-          "aiReason": "AI 데이터센터 인프라 확충에 따른 엔터프라이즈 네트워크 장비 수요 회복 기대감으로 비중을 확대함.",
-          "sector": "통신",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "Bloom Energy Corp",
-          "type": "축소",
-          "weightChange": "+0.08%p",
-          "impactScore": 2.640000000000007,
-          "subdetail": "1주 매도",
-          "qtyChange": 1,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "에너지",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "Quantinuum Inc",
-          "type": "축소",
-          "weightChange": "+0.08%p",
-          "impactScore": 2.640000000000007,
-          "subdetail": "1주 매도",
-          "qtyChange": 1,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "IT",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "Agility Robotics Inc",
-          "type": "축소",
-          "weightChange": "+0.06%p",
-          "impactScore": 1.9799999999999995,
-          "subdetail": "1주 매도",
-          "qtyChange": 1,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "로봇",
-          "etfCount": 1,
-          "isHousePick": false
-        }
-      ],
+      "changes": [],
       "topHoldings": [
         "Alphabet Inc",
         "Microsoft Corp",
         "Apple Inc",
         "Bloom Energy Corp"
       ],
-      "strategy": "빅테크 삼총사의 견고한 AI 생태계 주도권을 락인(Lock-in)하는 동시에, AI 데이터센터의 최대 병목으로 부각된 전력 인프라 테마(블룸에너지)를 전술적으로 편입하여 에너지 연계 알파를 극대화합니다."
+      "strategy": "빅테크(애플·MS·알파벳)의 견고한 AI 소프트웨어 독점력을 기본 축으로 삼고, AI 데이터센터의 전력 병목 현상을 해결할 핵심 인프라로 수요가 폭발한 블룸에너지(연료전지)를 공격적으로 담아 AI 파생 테마의 초과 수익을 포획했습니다."
     },
     {
       "name": "TIME K컬처",
@@ -233,195 +56,11 @@
         "파마리서치",
         "펄어비스"
       ],
-      "strategy": "전통적인 엔터·게임의 IP 파워 반등 모멘텀에 안주하지 않고, 글로벌 수출이 폭발하는 K-메디컬 에스테틱(파마리서치)과 차세대 바이오 신약 파이프라인까지 포트폴리오를 확장해 '글로벌 소비재화된 K-라이프스타일' 전반의 모멘텀을 흡수합니다."
+      "strategy": "전통 엔터·게임의 IP 모멘텀 회복뿐만 아니라 글로벌 수요가 폭증한 K-의료에스테틱(파마리서치)과 바이오 플랫폼(올릭스)으로 '컬처'의 범위를 확장해, 실질적인 글로벌 수출 성장이 입증된 종목군에 압축 투자했습니다."
     }
   ],
-  "allChanges": [
-    {
-      "stock": "안랩",
-      "type": "증가",
-      "weightChange": "+0.38%p",
-      "impactScore": 12.540000000000015,
-      "subdetail": "+1주 매수",
-      "qtyChange": 1,
-      "etfName": "TIME 코스닥",
-      "consecutiveDays": 1,
-      "aiReason": "사이버 보안 위협 증가에 따른 솔루션 수요 확대와 안정적인 실적 개선 기대감으로 비중을 확대함.",
-      "sector": "IT",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "삼현",
-      "type": "축소",
-      "weightChange": "+0.36%p",
-      "impactScore": 11.880000000000008,
-      "subdetail": "1주 매도",
-      "qtyChange": 1,
-      "etfName": "TIME 코스닥",
-      "consecutiveDays": 0,
-      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "자동차",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "엑스게이트",
-      "type": "축소",
-      "weightChange": "+0.02%p",
-      "impactScore": 0.6600000000000017,
-      "subdetail": "1주 매도",
-      "qtyChange": 1,
-      "etfName": "TIME 코스닥",
-      "consecutiveDays": 0,
-      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "IT",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "스피어",
-      "type": "축소",
-      "weightChange": "-0.44%p",
-      "impactScore": 14.520000000000003,
-      "subdetail": "57주 매도",
-      "qtyChange": 57,
-      "etfName": "TIME 코스닥",
-      "consecutiveDays": 0,
-      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "엔터테인먼트",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "대한광통신",
-      "type": "축소",
-      "weightChange": "-0.42%p",
-      "impactScore": 13.860000000000008,
-      "subdetail": "87주 매도",
-      "qtyChange": 87,
-      "etfName": "TIME 코스닥",
-      "consecutiveDays": 0,
-      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "통신",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "리브스메드",
-      "type": "축소",
-      "weightChange": "-0.49%p",
-      "impactScore": 16.169999999999998,
-      "subdetail": "28주 매도",
-      "qtyChange": 28,
-      "etfName": "TIME 코스닥",
-      "consecutiveDays": 0,
-      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "헬스케어",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "Bloom Energy Corp",
-      "type": "축소",
-      "weightChange": "+0.08%p",
-      "impactScore": 2.640000000000007,
-      "subdetail": "1주 매도",
-      "qtyChange": 1,
-      "etfName": "TIME 미국나스닥",
-      "consecutiveDays": 0,
-      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "에너지",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "Tesla Inc",
-      "type": "축소",
-      "weightChange": "-0.62%p",
-      "impactScore": 20.460000000000015,
-      "subdetail": "7주 매도",
-      "qtyChange": 7,
-      "etfName": "TIME 미국나스닥",
-      "consecutiveDays": 0,
-      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "자동차",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "Cisco Systems Inc",
-      "type": "증가",
-      "weightChange": "+0.54%p",
-      "impactScore": 17.820000000000007,
-      "subdetail": "+22주 매수",
-      "qtyChange": 22,
-      "etfName": "TIME 미국나스닥",
-      "consecutiveDays": 2,
-      "aiReason": "AI 데이터센터 인프라 확충에 따른 엔터프라이즈 네트워크 장비 수요 회복 기대감으로 비중을 확대함.",
-      "sector": "통신",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "Quantinuum Inc",
-      "type": "축소",
-      "weightChange": "+0.08%p",
-      "impactScore": 2.640000000000007,
-      "subdetail": "1주 매도",
-      "qtyChange": 1,
-      "etfName": "TIME 미국나스닥",
-      "consecutiveDays": 0,
-      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "IT",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "Agility Robotics Inc",
-      "type": "축소",
-      "weightChange": "+0.06%p",
-      "impactScore": 1.9799999999999995,
-      "subdetail": "1주 매도",
-      "qtyChange": 1,
-      "etfName": "TIME 미국나스닥",
-      "consecutiveDays": 0,
-      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "로봇",
-      "etfCount": 1,
-      "isHousePick": false
-    }
-  ],
-  "reportType": "일일",
-  "sectorFlow": {
-    "헬스케어": {
-      "in": 0,
-      "out": 16.169999999999998
-    },
-    "엔터테인먼트": {
-      "in": 0,
-      "out": 14.520000000000003
-    },
-    "통신": {
-      "in": 17.820000000000007,
-      "out": 13.860000000000008
-    },
-    "IT": {
-      "in": 12.540000000000015,
-      "out": 3.3000000000000087
-    },
-    "자동차": {
-      "in": 0,
-      "out": 32.340000000000025
-    },
-    "에너지": {
-      "in": 0,
-      "out": 2.640000000000007
-    },
-    "로봇": {
-      "in": 0,
-      "out": 1.9799999999999995
-    }
-  },
-  "dailyReportHtml": "<div class=\"report-section-title\" style=\"color:var(--accent-blue); font-weight:800;\">📊 일일 핵심 시황 리포트</div><div class=\"report-house-view\" style=\"margin-top:10px;\">당사는 최근 하드웨어 중심의 AI 랠리에서 한 발 나아가, AI 생태계 확장의 필수 불가결한 기반이자 방어적 성장을 겸비한 **‘사이버 보안 및 엔터프라이즈 네트워크 인프라’** 섹터로 유동성을 선제적으로 재배치하고 있습니다. \n\n글로벌 네트워크 및 보안 통합 솔루션의 리더인 시스코(Cisco)와 국내 독보적 보안 플랫폼인 안랩을 동시 편입한 것은, AI 도입 가속화에 따른 데이터 트래픽 폭증과 지정학적 안보 위협 속에서 구조적 수혜를 누릴 보안 밸류체인에 대한 강한 확신의 결과입니다. \n\n결론적으로 변동성 장세에 취약한 고밸류 모멘텀주를 덜어내고, 견고한 B2B 진입장벽과 실질적인 현금 흐름을 증명하고 있는 차세대 인프라·보안 섹터로 수급의 축을 이동시켜 절대 수익을 극대화하는 포지션 전략을 구사하고 있습니다.</div>"
+  "allChanges": [],
+  "reportType": "주간",
+  "sectorFlow": {},
+  "dailyReportHtml": "<div class=\"report-section-title\" style=\"color:var(--accent-blue); font-weight:800;\">📅 주간 종합 시황 리포트</div><div class=\"report-house-view\" style=\"margin-top:10px;\">이번 주 포트폴리오 내 유의미한 수급 이동이 관찰되지 않았습니다. 기존 핵심 포지션을 유지하며 다음 주 변동성을 대비합니다.</div>"
 }
