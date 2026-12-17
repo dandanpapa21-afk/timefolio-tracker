@@ -1,54 +1,34 @@
 {
-  "updateTime": "2026-12-16 19:58:08",
-  "houseView": "타임폴리오자산운용 수석 매니저입니다. \n\n우리는 최근 지수 연동형 대형주 중심의 매크로 장세에서 벗어나, 독자적인 글로벌 확장성과 실적 가시성을 입증한 **‘K-바이오’ 및 ‘수출 주도형 K-뷰티’ 섹터**로 수급을 과감히 이동시키고 있습니다. \n\n알테오젠과 케어젠처럼 글로벌 빅파마향 기술력으로 고성장이 담보된 바이오 플랫폼과, 미국 등 비중국향 인디 브랜드 침투율 확대로 최대 실적을 경신 중인 코스맥스·한국콜마에 압도적인 비중을 싣는 전략입니다. \n\n여기에 긴 구조조정을 거쳐 펀더멘털 정상화 및 극단적 밸류에이션 바닥을 탈출하는 CJ CGV와 같은 턴어라운드 소비재를 결합하여, 거시경제의 불확실성을 이겨낼 **‘구조적 실적 성장 기반의 강력한 알파(Alpha) 포트폴리오’**를 구축하고 있습니다.",
+  "updateTime": "2026-12-17 19:58:55",
+  "houseView": "당사는 현재 단순 기대감으로 오른 종목을 덜어내고, 실질적인 수익화 국면에 진입한 **‘엔드투엔드(End-to-End) AI 생태계’**로 포트폴리오의 수급을 과감히 이동시키고 있습니다. \n\n글로벌 파운드리 독점력을 지닌 TSMC를 통해 AI 하드웨어 인프라의 주도권을 확고히 다지는 동시에, Anthropic과 Shopify 매수를 통해 차세대 LLM 엔진부터 이커머스 AI 응용 플랫폼까지 밸류체인 전반을 선제적으로 장악하고 있습니다. \n\n결과적으로 기술적 해자를 갖춘 하드웨어 인프라와 강력한 실적으로 현금흐름을 증명해낼 **'AI 융합 소프트웨어 및 커머스'** 섹터의 비중을 극대화하는 것이 타임폴리오의 확고한 하우스 뷰입니다.",
   "topStocks": [
     {
-      "stock": "케어젠",
+      "stock": "Anthropic PBC",
       "count": 1,
       "etfs": [
-        "TIME K컬처"
+        "TIME 미국나스닥"
       ],
-      "maxImpact": 90.42,
+      "maxImpact": 37.290000000000006,
       "type": "증가",
       "isHousePick": false
     },
     {
-      "stock": "알테오젠",
+      "stock": "Shopify Inc",
       "count": 1,
       "etfs": [
-        "TIME K컬처"
+        "TIME 미국나스닥"
       ],
-      "maxImpact": 64.35,
+      "maxImpact": 17.16,
       "type": "증가",
       "isHousePick": false
     },
     {
-      "stock": "코스맥스",
+      "stock": "Taiwan Semiconductor Manufacturing Co Ltd",
       "count": 1,
       "etfs": [
-        "TIME K컬처"
+        "TIME 미국나스닥"
       ],
-      "maxImpact": 51.48000000000001,
-      "type": "증가",
-      "isHousePick": false
-    },
-    {
-      "stock": "한국콜마",
-      "count": 1,
-      "etfs": [
-        "TIME K컬처"
-      ],
-      "maxImpact": 33.33,
-      "type": "증가",
-      "isHousePick": false
-    },
-    {
-      "stock": "CJ CGV",
-      "count": 1,
-      "etfs": [
-        "TIME K컬처"
-      ],
-      "maxImpact": 4.2899999999999965,
+      "maxImpact": 13.860000000000001,
       "type": "증가",
       "isHousePick": false
     }
@@ -63,18 +43,18 @@
         "삼성SDI",
         "KB금융"
       ],
-      "strategy": "반도체 투톱(HBM 모멘텀)과 밸류업 수혜 금융주에 집중 오버웨이트하고 2차전지 반등 트리거를 선점하여, 지수 대비 이익 턴어라운드 강도가 높은 대형 주도주 중심의 초과 성과를 추구합니다."
+      "strategy": "AI 반도체 사이클 주도주(SK하이닉스·삼성전자)를 코어에 두고 밸류업 핵심 수혜주인 금융주와 낙폭과대 2차전지를 선별 압축 배분하여, 지수 베타를 방어하면서도 강력한 상방 모멘텀을 포획하는 주도주 압축 전략입니다."
     },
     {
       "name": "TIME 코리아배당",
       "changes": [],
       "topHoldings": [
         "SK하이닉스",
-        "KB금융",
         "우리금융지주",
+        "KB금융",
         "삼성전자우"
       ],
-      "strategy": "전통적인 고배당 금융주로 하방 안정성을 확보함과 동시에, 실적 턴어라운드로 배당 여력이 확대되는 반도체 핵심 성장주를 과감히 편입하는 ‘성장형 배당(Total Return)’ 전략으로 배당 지수 대비 알파를 창출합니다."
+      "strategy": "단순 저PBR·고배당주에 머무는 전통적 방식을 탈피해 주주환원 여력이 폭발하는 금융지주와 실적 턴어라운드 대형 성장주(SK하이닉스)를 동시 편입함으로써, 배당 수익에 폭발적인 자본 차익(Capital Gain)까지 결합한 토탈리턴(Total Return) 극대화 전략입니다."
     },
     {
       "name": "TIME 코스닥",
@@ -83,306 +63,314 @@
         "레인보우로보틱스",
         "안랩",
         "로보티즈",
-        "알테오젠"
+        "에코프로"
       ],
-      "strategy": "지수 기여도가 분산된 대형주 대신 피지컬 AI·지능형 로봇의 구조적 성장성과 글로벌 기술수출 파이프라인을 보유한 독점적 플랫폼 바이오 등 고베타 핵심 혁신 테마에 압축 베팅하는 공격적 액티브 전략입니다."
+      "strategy": "지수 대형주 단순 추종을 지양하고 차세대 메가트렌드인 '피지컬 AI 및 로봇(레인보우로보틱스·로보티즈)'과 개별 테마 모멘텀주를 공격적으로 오버웨이트하여, 고베타(High-Beta) 시장 환경에서 가파른 알파를 창출하는 테마 스나이핑 전략입니다."
     },
     {
       "name": "TIME 미국나스닥",
-      "changes": [],
+      "changes": [
+        {
+          "stock": "Anthropic PBC",
+          "type": "증가",
+          "weightChange": "+1.13%p",
+          "impactScore": 37.290000000000006,
+          "subdetail": "+39주 매수",
+          "qtyChange": 39,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "최신 파운데이션 모델(Claude) 경쟁력과 엔터프라이즈 AI 시장 점유율 확대에 따른 고성장 기대감으로 비중을 확대함.",
+          "sector": "소프트웨어",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Dell Technologies Inc",
+          "type": "전량매도",
+          "weightChange": "-0.65%p",
+          "impactScore": 21.45,
+          "subdetail": "🚨 포트폴리오 제외",
+          "qtyChange": 11,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "하드웨어",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Alphabet Inc",
+          "type": "축소",
+          "weightChange": "-0.62%p",
+          "impactScore": 20.45999999999999,
+          "subdetail": "10주 매도",
+          "qtyChange": 10,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "인터넷",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Apple Inc",
+          "type": "축소",
+          "weightChange": "-0.61%p",
+          "impactScore": 20.130000000000024,
+          "subdetail": "8주 매도",
+          "qtyChange": 8,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "하드웨어",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Microsoft Corp",
+          "type": "축소",
+          "weightChange": "-0.59%p",
+          "impactScore": 19.469999999999985,
+          "subdetail": "6주 매도",
+          "qtyChange": 6,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "소프트웨어",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Shopify Inc",
+          "type": "증가",
+          "weightChange": "+0.52%p",
+          "impactScore": 17.16,
+          "subdetail": "+15주 매수",
+          "qtyChange": 15,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "전자상거래 점유율 확대와 물류 사업 매각 이후 본격화된 영업이익률 개선세를 긍정적으로 평가해 비중을 확대함.",
+          "sector": "이커머스",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Taiwan Semiconductor Manufacturing Co Ltd",
+          "type": "증가",
+          "weightChange": "+0.42%p",
+          "impactScore": 13.860000000000001,
+          "subdetail": "+7주 매수",
+          "qtyChange": 7,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "빅테크 기업들의 AI 가속기 수요 폭증에 따른 선단 공정 파운드리 독점력과 견고한 실적 모멘텀을 반영해 비중을 확대함.",
+          "sector": "반도체",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "SK hynix Inc",
+          "type": "축소",
+          "weightChange": "-0.12%p",
+          "impactScore": 3.96000000000001,
+          "subdetail": "1주 매도",
+          "qtyChange": 1,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "반도체",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Quantinuum Inc",
+          "type": "축소",
+          "weightChange": "+0.11%p",
+          "impactScore": 3.630000000000001,
+          "subdetail": "1주 매도",
+          "qtyChange": 1,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "양자컴퓨팅",
+          "etfCount": 1,
+          "isHousePick": false
+        }
+      ],
       "topHoldings": [
         "Alphabet Inc",
         "Microsoft Corp",
         "Apple Inc",
         "Bloom Energy Corp"
       ],
-      "strategy": "빅테크의 견고한 AI 소프트웨어 플랫폼 리더십을 베이스로 깔고, AI 데이터센터 확충에 필수적인 차세대 전력·인프라 밸류체인(블룸에너지)을 믹스하여 지수 대비 확실한 비대칭 초과 수익을 노립니다."
+      "strategy": "빅테크 3대장(MS·알파벳·애플)을 통해 AI 플랫폼 패권을 확보함과 동시에 AI 데이터센터의 구조적 병목으로 부각된 친환경 전력 인프라(블룸에너지)에 전략적으로 베팅하여, 나스닥 100 지수를 상회하는 AI 전력 밸류체인 알파를 공략하는 전략입니다."
     },
     {
       "name": "TIME K컬처",
-      "changes": [
-        {
-          "stock": "CJ",
-          "type": "전량매도",
-          "weightChange": "-2.82%p",
-          "impactScore": 93.05999999999999,
-          "subdetail": "🚨 포트폴리오 제외",
-          "qtyChange": 187,
-          "etfName": "TIME K컬처",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "지주",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "케어젠",
-          "type": "증가",
-          "weightChange": "+2.74%p",
-          "impactScore": 90.42,
-          "subdetail": "+653주 매수",
-          "qtyChange": 653,
-          "etfName": "TIME K컬처",
-          "consecutiveDays": 1,
-          "aiReason": "펩타이드 기반 혈당 조절 건강기능식품의 글로벌 유통망 확대와 수출 호조에 따른 성장성이 부각되었습니다.",
-          "sector": "헬스케어",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "알테오젠",
-          "type": "증가",
-          "weightChange": "+1.95%p",
-          "impactScore": 64.35,
-          "subdetail": "+98주 매수",
-          "qtyChange": 98,
-          "etfName": "TIME K컬처",
-          "consecutiveDays": 1,
-          "aiReason": "피하주사(SC) 제형 변경 플랫폼 기술수출 확대와 글로벌 빅파마향 마일스톤 본격 유입 기대감이 반영되었습니다.",
-          "sector": "헬스케어",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "코스맥스",
-          "type": "증가",
-          "weightChange": "+1.56%p",
-          "impactScore": 51.48000000000001,
-          "subdetail": "+37주 매수",
-          "qtyChange": 37,
-          "etfName": "TIME K컬처",
-          "consecutiveDays": 1,
-          "aiReason": "K-뷰티 인디 브랜드의 글로벌 흥행 돌풍에 힘입은 화장품 ODM 수주 급증과 사상 최대 실적 기대감이 작용했습니다.",
-          "sector": "소비재",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "SAMG엔터",
-          "type": "축소",
-          "weightChange": "-1.51%p",
-          "impactScore": 49.830000000000005,
-          "subdetail": "805주 매도",
-          "qtyChange": 805,
-          "etfName": "TIME K컬처",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "미디어",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "한국콜마",
-          "type": "증가",
-          "weightChange": "+1.01%p",
-          "impactScore": 33.33,
-          "subdetail": "+63주 매수",
-          "qtyChange": 63,
-          "etfName": "TIME K컬처",
-          "consecutiveDays": 1,
-          "aiReason": "글로벌 선케어 시장 중심의 ODM 수주 폭증과 자회사 HK이노엔의 견조한 성장에 따른 호실적 지속 전망 때문입니다.",
-          "sector": "소비재",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "CJ CGV",
-          "type": "증가",
-          "weightChange": "-0.13%p",
-          "impactScore": 4.2899999999999965,
-          "subdetail": "+1주 매수",
-          "qtyChange": 1,
-          "etfName": "TIME K컬처",
-          "consecutiveDays": 1,
-          "aiReason": "국내외 대작 영화 개봉에 따른 관람객 회복과 해외 법인 실적 개선 등 구조적 턴어라운드 기대감이 유입되었습니다.",
-          "sector": "미디어",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "이노션",
-          "type": "증가",
-          "weightChange": "-0.11%p",
-          "impactScore": 3.6299999999999897,
-          "subdetail": "+1주 매수",
-          "qtyChange": 1,
-          "etfName": "TIME K컬처",
-          "consecutiveDays": 1,
-          "aiReason": "현대차그룹의 신차 마케팅 물량 지속과 비계열 광고주 확대, 안정적인 배당 매력이 부각되었습니다.",
-          "sector": "미디어",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "스튜디오드래곤",
-          "type": "증가",
-          "weightChange": "-0.07%p",
-          "impactScore": 2.3099999999999974,
-          "subdetail": "+2주 매수",
-          "qtyChange": 2,
-          "etfName": "TIME K컬처",
-          "consecutiveDays": 1,
-          "aiReason": "글로벌 OTT향 대작 편성 확대와 제작비 효율화를 통한 실적 바닥 통과 및 턴어라운드 가능성에 주목했습니다.",
-          "sector": "미디어",
-          "etfCount": 1,
-          "isHousePick": false
-        }
-      ],
+      "changes": [],
       "topHoldings": [
         "올릭스",
         "와이지엔터테인먼트",
         "파마리서치",
         "케어젠"
       ],
-      "strategy": "기존 엔터테인먼트의 아티스트 IP 모멘텀에 안주하지 않고, 글로벌 시장에서 폭발적으로 성장 중인 K-의료에스테틱과 바이오·헬스케어로 포트폴리오를 확장해 '글로벌 소비재 융합' 테마로 승부수를 던집니다."
+      "strategy": "K-컬처의 범주를 단순 엔터에 가두지 않고 높은 영업이익률과 글로벌 수출 확장성을 증명한 'K-뷰티 및 에스테틱·바이오(파마리서치·케어젠·올릭스)'로 과감히 확장 재정의하여, 변동성은 낮추고 실적 가시성은 극대화한 신개념 문화소비재 전략입니다."
     }
   ],
   "allChanges": [
     {
-      "stock": "케어젠",
-      "type": "증가",
-      "weightChange": "+2.74%p",
-      "impactScore": 90.42,
-      "subdetail": "+653주 매수",
-      "qtyChange": 653,
-      "etfName": "TIME K컬처",
-      "consecutiveDays": 1,
-      "aiReason": "펩타이드 기반 혈당 조절 건강기능식품의 글로벌 유통망 확대와 수출 호조에 따른 성장성이 부각되었습니다.",
-      "sector": "헬스케어",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "알테오젠",
-      "type": "증가",
-      "weightChange": "+1.95%p",
-      "impactScore": 64.35,
-      "subdetail": "+98주 매수",
-      "qtyChange": 98,
-      "etfName": "TIME K컬처",
-      "consecutiveDays": 1,
-      "aiReason": "피하주사(SC) 제형 변경 플랫폼 기술수출 확대와 글로벌 빅파마향 마일스톤 본격 유입 기대감이 반영되었습니다.",
-      "sector": "헬스케어",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "코스맥스",
-      "type": "증가",
-      "weightChange": "+1.56%p",
-      "impactScore": 51.48000000000001,
-      "subdetail": "+37주 매수",
-      "qtyChange": 37,
-      "etfName": "TIME K컬처",
-      "consecutiveDays": 1,
-      "aiReason": "K-뷰티 인디 브랜드의 글로벌 흥행 돌풍에 힘입은 화장품 ODM 수주 급증과 사상 최대 실적 기대감이 작용했습니다.",
-      "sector": "소비재",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "스튜디오드래곤",
-      "type": "증가",
-      "weightChange": "-0.07%p",
-      "impactScore": 2.3099999999999974,
-      "subdetail": "+2주 매수",
-      "qtyChange": 2,
-      "etfName": "TIME K컬처",
-      "consecutiveDays": 1,
-      "aiReason": "글로벌 OTT향 대작 편성 확대와 제작비 효율화를 통한 실적 바닥 통과 및 턴어라운드 가능성에 주목했습니다.",
-      "sector": "미디어",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "이노션",
-      "type": "증가",
-      "weightChange": "-0.11%p",
-      "impactScore": 3.6299999999999897,
-      "subdetail": "+1주 매수",
-      "qtyChange": 1,
-      "etfName": "TIME K컬처",
-      "consecutiveDays": 1,
-      "aiReason": "현대차그룹의 신차 마케팅 물량 지속과 비계열 광고주 확대, 안정적인 배당 매력이 부각되었습니다.",
-      "sector": "미디어",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "CJ CGV",
-      "type": "증가",
-      "weightChange": "-0.13%p",
-      "impactScore": 4.2899999999999965,
-      "subdetail": "+1주 매수",
-      "qtyChange": 1,
-      "etfName": "TIME K컬처",
-      "consecutiveDays": 1,
-      "aiReason": "국내외 대작 영화 개봉에 따른 관람객 회복과 해외 법인 실적 개선 등 구조적 턴어라운드 기대감이 유입되었습니다.",
-      "sector": "미디어",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "한국콜마",
-      "type": "증가",
-      "weightChange": "+1.01%p",
-      "impactScore": 33.33,
-      "subdetail": "+63주 매수",
-      "qtyChange": 63,
-      "etfName": "TIME K컬처",
-      "consecutiveDays": 1,
-      "aiReason": "글로벌 선케어 시장 중심의 ODM 수주 폭증과 자회사 HK이노엔의 견조한 성장에 따른 호실적 지속 전망 때문입니다.",
-      "sector": "소비재",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "SAMG엔터",
+      "stock": "Alphabet Inc",
       "type": "축소",
-      "weightChange": "-1.51%p",
-      "impactScore": 49.830000000000005,
-      "subdetail": "805주 매도",
-      "qtyChange": 805,
-      "etfName": "TIME K컬처",
+      "weightChange": "-0.62%p",
+      "impactScore": 20.45999999999999,
+      "subdetail": "10주 매도",
+      "qtyChange": 10,
+      "etfName": "TIME 미국나스닥",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "미디어",
+      "sector": "인터넷",
       "etfCount": 1,
       "isHousePick": false
     },
     {
-      "stock": "CJ",
-      "type": "전량매도",
-      "weightChange": "-2.82%p",
-      "impactScore": 93.05999999999999,
-      "subdetail": "🚨 포트폴리오 제외",
-      "qtyChange": 187,
-      "etfName": "TIME K컬처",
+      "stock": "Microsoft Corp",
+      "type": "축소",
+      "weightChange": "-0.59%p",
+      "impactScore": 19.469999999999985,
+      "subdetail": "6주 매도",
+      "qtyChange": 6,
+      "etfName": "TIME 미국나스닥",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "지주",
+      "sector": "소프트웨어",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Apple Inc",
+      "type": "축소",
+      "weightChange": "-0.61%p",
+      "impactScore": 20.130000000000024,
+      "subdetail": "8주 매도",
+      "qtyChange": 8,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "하드웨어",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Anthropic PBC",
+      "type": "증가",
+      "weightChange": "+1.13%p",
+      "impactScore": 37.290000000000006,
+      "subdetail": "+39주 매수",
+      "qtyChange": 39,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "최신 파운데이션 모델(Claude) 경쟁력과 엔터프라이즈 AI 시장 점유율 확대에 따른 고성장 기대감으로 비중을 확대함.",
+      "sector": "소프트웨어",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Quantinuum Inc",
+      "type": "축소",
+      "weightChange": "+0.11%p",
+      "impactScore": 3.630000000000001,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "양자컴퓨팅",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "SK hynix Inc",
+      "type": "축소",
+      "weightChange": "-0.12%p",
+      "impactScore": 3.96000000000001,
+      "subdetail": "1주 매도",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "반도체",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "type": "증가",
+      "weightChange": "+0.42%p",
+      "impactScore": 13.860000000000001,
+      "subdetail": "+7주 매수",
+      "qtyChange": 7,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "빅테크 기업들의 AI 가속기 수요 폭증에 따른 선단 공정 파운드리 독점력과 견고한 실적 모멘텀을 반영해 비중을 확대함.",
+      "sector": "반도체",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Shopify Inc",
+      "type": "증가",
+      "weightChange": "+0.52%p",
+      "impactScore": 17.16,
+      "subdetail": "+15주 매수",
+      "qtyChange": 15,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "전자상거래 점유율 확대와 물류 사업 매각 이후 본격화된 영업이익률 개선세를 긍정적으로 평가해 비중을 확대함.",
+      "sector": "이커머스",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Dell Technologies Inc",
+      "type": "전량매도",
+      "weightChange": "-0.65%p",
+      "impactScore": 21.45,
+      "subdetail": "🚨 포트폴리오 제외",
+      "qtyChange": 11,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "하드웨어",
       "etfCount": 1,
       "isHousePick": false
     }
   ],
   "reportType": "일일",
   "sectorFlow": {
-    "지주": {
+    "소프트웨어": {
+      "in": 37.290000000000006,
+      "out": 19.469999999999985
+    },
+    "하드웨어": {
       "in": 0,
-      "out": 93.05999999999999
+      "out": 41.58000000000003
     },
-    "헬스케어": {
-      "in": 154.76999999999998,
+    "인터넷": {
+      "in": 0,
+      "out": 20.45999999999999
+    },
+    "이커머스": {
+      "in": 17.16,
       "out": 0
     },
-    "소비재": {
-      "in": 84.81,
-      "out": 0
+    "반도체": {
+      "in": 13.860000000000001,
+      "out": 3.96000000000001
     },
-    "미디어": {
-      "in": 10.229999999999983,
-      "out": 49.830000000000005
+    "양자컴퓨팅": {
+      "in": 0,
+      "out": 3.630000000000001
     }
   },
-  "dailyReportHtml": "<div class=\"report-section-title\" style=\"color:var(--accent-blue); font-weight:800;\">📊 일일 핵심 시황 리포트</div><div class=\"report-house-view\" style=\"margin-top:10px;\">타임폴리오자산운용 수석 매니저입니다. \n\n우리는 최근 지수 연동형 대형주 중심의 매크로 장세에서 벗어나, 독자적인 글로벌 확장성과 실적 가시성을 입증한 **‘K-바이오’ 및 ‘수출 주도형 K-뷰티’ 섹터**로 수급을 과감히 이동시키고 있습니다. \n\n알테오젠과 케어젠처럼 글로벌 빅파마향 기술력으로 고성장이 담보된 바이오 플랫폼과, 미국 등 비중국향 인디 브랜드 침투율 확대로 최대 실적을 경신 중인 코스맥스·한국콜마에 압도적인 비중을 싣는 전략입니다. \n\n여기에 긴 구조조정을 거쳐 펀더멘털 정상화 및 극단적 밸류에이션 바닥을 탈출하는 CJ CGV와 같은 턴어라운드 소비재를 결합하여, 거시경제의 불확실성을 이겨낼 **‘구조적 실적 성장 기반의 강력한 알파(Alpha) 포트폴리오’**를 구축하고 있습니다.</div>"
+  "dailyReportHtml": "<div class=\"report-section-title\" style=\"color:var(--accent-blue); font-weight:800;\">📊 일일 핵심 시황 리포트</div><div class=\"report-house-view\" style=\"margin-top:10px;\">당사는 현재 단순 기대감으로 오른 종목을 덜어내고, 실질적인 수익화 국면에 진입한 **‘엔드투엔드(End-to-End) AI 생태계’**로 포트폴리오의 수급을 과감히 이동시키고 있습니다. \n\n글로벌 파운드리 독점력을 지닌 TSMC를 통해 AI 하드웨어 인프라의 주도권을 확고히 다지는 동시에, Anthropic과 Shopify 매수를 통해 차세대 LLM 엔진부터 이커머스 AI 응용 플랫폼까지 밸류체인 전반을 선제적으로 장악하고 있습니다. \n\n결과적으로 기술적 해자를 갖춘 하드웨어 인프라와 강력한 실적으로 현금흐름을 증명해낼 **'AI 융합 소프트웨어 및 커머스'** 섹터의 비중을 극대화하는 것이 타임폴리오의 확고한 하우스 뷰입니다.</div>"
 }
