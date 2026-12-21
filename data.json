@@ -1,7 +1,58 @@
 {
-  "updateTime": "2026-12-20 19:57:40",
-  "houseView": "이번 주 포트폴리오 내 유의미한 수급 이동이 관찰되지 않았습니다. 기존 핵심 포지션을 유지하며 다음 주 변동성을 대비합니다.",
-  "topStocks": [],
+  "updateTime": "2026-12-21 19:58:02",
+  "houseView": "당사는 최근 AI 랠리가 특정 주도주를 넘어 생태계 전반으로 확산되는 국면에 진입했다고 판단하여, 수급을 **'차세대 AI 하드웨어 풀스택'**과 이를 뒷받침할 **'데이터센터 전력 인프라'** 섹터로 집중 이동시키고 있습니다. \n\n마이크론, 브로드컴, AMD, 퀄컴을 동시 편입함으로써 메모리(HBM)와 커스텀 칩·네트워킹, 그리고 온디바이스 AI로 다변화되는 반도체 밸류체인의 구조적 성장을 선제적으로 흡수하고자 합니다. \n\n여기에 폭발적인 AI 연산 수요로 가장 큰 병목이 된 전력 이슈를 해결할 블룸에너지를 결합하여, 실질적인 인프라 병목 해소 기업들을 중심으로 하반기 포트폴리오의 강력한 알파(Alpha)를 창출하는 전략입니다.",
+  "topStocks": [
+    {
+      "stock": "Micron Technology Inc",
+      "count": 1,
+      "etfs": [
+        "TIME 미국나스닥"
+      ],
+      "maxImpact": 32.00999999999999,
+      "type": "증가",
+      "isHousePick": false
+    },
+    {
+      "stock": "Bloom Energy Corp",
+      "count": 1,
+      "etfs": [
+        "TIME 미국나스닥"
+      ],
+      "maxImpact": 26.06999999999999,
+      "type": "증가",
+      "isHousePick": false
+    },
+    {
+      "stock": "Advanced Micro Devices Inc",
+      "count": 1,
+      "etfs": [
+        "TIME 미국나스닥"
+      ],
+      "maxImpact": 23.760000000000005,
+      "type": "증가",
+      "isHousePick": false
+    },
+    {
+      "stock": "Broadcom Inc",
+      "count": 1,
+      "etfs": [
+        "TIME 미국나스닥"
+      ],
+      "maxImpact": 18.809999999999988,
+      "type": "증가",
+      "isHousePick": false
+    },
+    {
+      "stock": "QUALCOMM Inc",
+      "count": 1,
+      "etfs": [
+        "TIME 미국나스닥"
+      ],
+      "maxImpact": 1.6500000000000015,
+      "type": "증가",
+      "isHousePick": false
+    }
+  ],
   "etfs": [
     {
       "name": "TIME 코스피",
@@ -12,7 +63,7 @@
         "삼성에스디에스",
         "KB금융"
       ],
-      "strategy": "HBM 중심의 AI 메모리 반등 탄력과 정부 밸류업 정책 지속에 따른 대형 금융지주로의 기관 수급 유입에 집중하여, 실적 개선 대형주와 저PBR 대표주 간의 균형 있는 비중 조절로 지수 대비 알파를 창출했습니다."
+      "strategy": "AI 메모리 슈퍼사이클의 정점에 선 반도체 대형주와 엔터프라이즈 AI 모멘텀을 선점하고, 밸류업 정책의 실질적 수혜를 받는 리딩 금융주를 결합해 지수 견인력과 하방 안정성을 동시에 확보하는 투트랙 전략입니다."
     },
     {
       "name": "TIME 코리아배당",
@@ -23,7 +74,7 @@
         "우리금융지주",
         "삼성전자우"
       ],
-      "strategy": "주주환원 확대 정책의 직접 수혜를 받는 밸류업 금융주를 중심으로 안정적 배당 재원을 확보하는 한편, 사상 최대 실적을 기반으로 특별 주주환원 여력이 커진 메모리 반도체 대형주를 적극 편입해 인컴과 자본 차익을 동시에 극대화했습니다."
+      "strategy": "단순 고배당주 편입이라는 정적 프레임을 깨고, 밸류업의 핵심인 저PBR 금융지주와 막대한 현금흐름으로 주주환원 확대가 기대되는 테크 주도주(SK하이닉스 등)를 결합하여 배당수익과 자본차익(Capital Gain)을 동시에 극대화합니다."
     },
     {
       "name": "TIME 코스닥",
@@ -32,20 +83,147 @@
         "안랩",
         "레인보우로보틱스",
         "로보티즈",
-        "에코프로"
+        "알테오젠"
       ],
-      "strategy": "대기업 협력 및 피지컬 AI 상용화 기대감으로 시장 주도주로 떠오른 로봇 테마에 집중 투자하고, 글로벌 AI 보안 수요(안랩) 및 바닥권 2차전지(에코프로)의 기술적 반등 흐름에 기민하게 대응해 코스닥 지수를 아웃퍼폼했습니다."
+      "strategy": "지수 내 비중이 큰 2차전지 등을 과감히 덜어내고, AI의 물리적 실체인 '휴머노이드/서비스 로봇'과 기술수출 모멘텀이 입증된 '차세대 바이오 플랫폼'에 압축 투자하여 지수 대비 강력한 고베타 알파를 추구합니다."
     },
     {
       "name": "TIME 미국나스닥",
-      "changes": [],
+      "changes": [
+        {
+          "stock": "Apple Inc",
+          "type": "축소",
+          "weightChange": "-1.40%p",
+          "impactScore": 46.2,
+          "subdetail": "20주 매도",
+          "qtyChange": 20,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "빅테크",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Micron Technology Inc",
+          "type": "증가",
+          "weightChange": "+0.97%p",
+          "impactScore": 32.00999999999999,
+          "subdetail": "+6주 매수",
+          "qtyChange": 6,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "HBM 공급 본격화와 메모리 반도체 가격 상승에 따른 실적 턴어라운드 기대감으로 매수했습니다.",
+          "sector": "반도체",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Amazon.com Inc",
+          "type": "축소",
+          "weightChange": "-0.88%p",
+          "impactScore": 29.039999999999985,
+          "subdetail": "17주 매도",
+          "qtyChange": 17,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "빅테크",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Bloom Energy Corp",
+          "type": "증가",
+          "weightChange": "+0.79%p",
+          "impactScore": 26.06999999999999,
+          "subdetail": "+14주 매수",
+          "qtyChange": 14,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "AI 데이터센터 증설에 따른 전력 부족 현상으로 고효율 고체산화물 연료전지 수혜가 기대되어 매수했습니다.",
+          "sector": "에너지",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Advanced Micro Devices Inc",
+          "type": "증가",
+          "weightChange": "+0.72%p",
+          "impactScore": 23.760000000000005,
+          "subdetail": "+6주 매수",
+          "qtyChange": 6,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "차세대 AI 가속기(MI 시리즈) 매출 본격화 및 시장 점유율 확대 전망에 따라 매수했습니다.",
+          "sector": "반도체",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Broadcom Inc",
+          "type": "증가",
+          "weightChange": "+0.57%p",
+          "impactScore": 18.809999999999988,
+          "subdetail": "+7주 매수",
+          "qtyChange": 7,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "맞춤형 AI ASIC 칩 및 고성능 AI 네트워킹 장비 수요 급증에 따른 구조적 성장을 보고 매수했습니다.",
+          "sector": "반도체",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Eli Lilly & Co",
+          "type": "축소",
+          "weightChange": "-0.54%p",
+          "impactScore": 17.820000000000004,
+          "subdetail": "2주 매도",
+          "qtyChange": 2,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "헬스케어",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "QUALCOMM Inc",
+          "type": "증가",
+          "weightChange": "+0.05%p",
+          "impactScore": 1.6500000000000015,
+          "subdetail": "+1주 매수",
+          "qtyChange": 1,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "스마트폰 온디바이스 AI 칩 탑재 확대와 AI PC용 프로세서 공급 성과를 기대하고 매수했습니다.",
+          "sector": "반도체",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "Sandisk Corp",
+          "type": "증가",
+          "weightChange": "+0.01%p",
+          "impactScore": 0.329999999999998,
+          "subdetail": "+1주 매수",
+          "qtyChange": 1,
+          "etfName": "TIME 미국나스닥",
+          "consecutiveDays": 1,
+          "aiReason": "AI 서버發 스토리지 수요 폭증 및 낸드(NAND) 플래시 메모리 가격 반등 수혜를 전망하여 매수했습니다.",
+          "sector": "반도체",
+          "etfCount": 1,
+          "isHousePick": false
+        }
+      ],
       "topHoldings": [
+        "Bloom Energy Corp",
         "Alphabet Inc",
         "Meta Platforms Inc",
-        "Bloom Energy Corp",
         "Microsoft Corp"
       ],
-      "strategy": "실적 가시성이 입증된 빅테크의 AI 소프트웨어·클라우드 인프라 지배력을 베이스로 깔고, AI 데이터센터 폭증으로 인한 전력 병목 현상의 핵심 대안으로 급부상한 청정에너지 인프라(블룸에너지)를 선제적으로 공략해 초과 수익을 확보했습니다."
+      "strategy": "자체 AI 생태계로 현금 창출력을 입증한 메가캡 빅테크(Alphabet, Meta, MSFT)를 코어로 두되, AI 데이터센터 가동의 최대 병목으로 떠오른 독립 전력원(블룸에너지)을 선제적으로 편입해 AI 인프라 확장의 실질적 수혜를 타깃합니다."
     },
     {
       "name": "TIME K컬처",
@@ -56,11 +234,155 @@
         "파마리서치",
         "케어젠"
       ],
-      "strategy": "음원·공연 중심의 전통 엔터 모멘텀 회복에 더해 글로벌 수출 실적이 폭발하는 스킨부스터·에스테틱 및 기능성 펩타이드 등 'K-뷰티·바이오'의 강력한 해외 소비재 수요에 공격적으로 베팅했습니다."
+      "strategy": "기존의 K-Pop 기획사 중심 포트폴리오를 넘어 글로벌 수출 호조를 보이는 'K-에스테틱 및 바이오·헬스케어'로 투자 유니버스를 공격적으로 확장함으로써, 엔터 업종의 실적 변동성을 헤지하고 구조적 고성장 섹터의 초과 수익을 포착합니다."
     }
   ],
-  "allChanges": [],
-  "reportType": "주간",
-  "sectorFlow": {},
-  "dailyReportHtml": "<div class=\"report-section-title\" style=\"color:var(--accent-blue); font-weight:800;\">📅 주간 종합 시황 리포트</div><div class=\"report-house-view\" style=\"margin-top:10px;\">이번 주 포트폴리오 내 유의미한 수급 이동이 관찰되지 않았습니다. 기존 핵심 포지션을 유지하며 다음 주 변동성을 대비합니다.</div>"
+  "allChanges": [
+    {
+      "stock": "Bloom Energy Corp",
+      "type": "증가",
+      "weightChange": "+0.79%p",
+      "impactScore": 26.06999999999999,
+      "subdetail": "+14주 매수",
+      "qtyChange": 14,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "AI 데이터센터 증설에 따른 전력 부족 현상으로 고효율 고체산화물 연료전지 수혜가 기대되어 매수했습니다.",
+      "sector": "에너지",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Broadcom Inc",
+      "type": "증가",
+      "weightChange": "+0.57%p",
+      "impactScore": 18.809999999999988,
+      "subdetail": "+7주 매수",
+      "qtyChange": 7,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "맞춤형 AI ASIC 칩 및 고성능 AI 네트워킹 장비 수요 급증에 따른 구조적 성장을 보고 매수했습니다.",
+      "sector": "반도체",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Advanced Micro Devices Inc",
+      "type": "증가",
+      "weightChange": "+0.72%p",
+      "impactScore": 23.760000000000005,
+      "subdetail": "+6주 매수",
+      "qtyChange": 6,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "차세대 AI 가속기(MI 시리즈) 매출 본격화 및 시장 점유율 확대 전망에 따라 매수했습니다.",
+      "sector": "반도체",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Amazon.com Inc",
+      "type": "축소",
+      "weightChange": "-0.88%p",
+      "impactScore": 29.039999999999985,
+      "subdetail": "17주 매도",
+      "qtyChange": 17,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "빅테크",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Micron Technology Inc",
+      "type": "증가",
+      "weightChange": "+0.97%p",
+      "impactScore": 32.00999999999999,
+      "subdetail": "+6주 매수",
+      "qtyChange": 6,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "HBM 공급 본격화와 메모리 반도체 가격 상승에 따른 실적 턴어라운드 기대감으로 매수했습니다.",
+      "sector": "반도체",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Apple Inc",
+      "type": "축소",
+      "weightChange": "-1.40%p",
+      "impactScore": 46.2,
+      "subdetail": "20주 매도",
+      "qtyChange": 20,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "빅테크",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "QUALCOMM Inc",
+      "type": "증가",
+      "weightChange": "+0.05%p",
+      "impactScore": 1.6500000000000015,
+      "subdetail": "+1주 매수",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "스마트폰 온디바이스 AI 칩 탑재 확대와 AI PC용 프로세서 공급 성과를 기대하고 매수했습니다.",
+      "sector": "반도체",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Sandisk Corp",
+      "type": "증가",
+      "weightChange": "+0.01%p",
+      "impactScore": 0.329999999999998,
+      "subdetail": "+1주 매수",
+      "qtyChange": 1,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 1,
+      "aiReason": "AI 서버發 스토리지 수요 폭증 및 낸드(NAND) 플래시 메모리 가격 반등 수혜를 전망하여 매수했습니다.",
+      "sector": "반도체",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "Eli Lilly & Co",
+      "type": "축소",
+      "weightChange": "-0.54%p",
+      "impactScore": 17.820000000000004,
+      "subdetail": "2주 매도",
+      "qtyChange": 2,
+      "etfName": "TIME 미국나스닥",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "헬스케어",
+      "etfCount": 1,
+      "isHousePick": false
+    }
+  ],
+  "reportType": "일일",
+  "sectorFlow": {
+    "빅테크": {
+      "in": 0,
+      "out": 75.23999999999998
+    },
+    "반도체": {
+      "in": 76.55999999999999,
+      "out": 0
+    },
+    "에너지": {
+      "in": 26.06999999999999,
+      "out": 0
+    },
+    "헬스케어": {
+      "in": 0,
+      "out": 17.820000000000004
+    }
+  },
+  "dailyReportHtml": "<div class=\"report-section-title\" style=\"color:var(--accent-blue); font-weight:800;\">📊 일일 핵심 시황 리포트</div><div class=\"report-house-view\" style=\"margin-top:10px;\">당사는 최근 AI 랠리가 특정 주도주를 넘어 생태계 전반으로 확산되는 국면에 진입했다고 판단하여, 수급을 **'차세대 AI 하드웨어 풀스택'**과 이를 뒷받침할 **'데이터센터 전력 인프라'** 섹터로 집중 이동시키고 있습니다. \n\n마이크론, 브로드컴, AMD, 퀄컴을 동시 편입함으로써 메모리(HBM)와 커스텀 칩·네트워킹, 그리고 온디바이스 AI로 다변화되는 반도체 밸류체인의 구조적 성장을 선제적으로 흡수하고자 합니다. \n\n여기에 폭발적인 AI 연산 수요로 가장 큰 병목이 된 전력 이슈를 해결할 블룸에너지를 결합하여, 실질적인 인프라 병목 해소 기업들을 중심으로 하반기 포트폴리오의 강력한 알파(Alpha)를 창출하는 전략입니다.</div>"
 }
