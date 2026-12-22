@@ -1,54 +1,54 @@
 {
-  "updateTime": "2026-12-21 19:58:02",
-  "houseView": "당사는 최근 AI 랠리가 특정 주도주를 넘어 생태계 전반으로 확산되는 국면에 진입했다고 판단하여, 수급을 **'차세대 AI 하드웨어 풀스택'**과 이를 뒷받침할 **'데이터센터 전력 인프라'** 섹터로 집중 이동시키고 있습니다. \n\n마이크론, 브로드컴, AMD, 퀄컴을 동시 편입함으로써 메모리(HBM)와 커스텀 칩·네트워킹, 그리고 온디바이스 AI로 다변화되는 반도체 밸류체인의 구조적 성장을 선제적으로 흡수하고자 합니다. \n\n여기에 폭발적인 AI 연산 수요로 가장 큰 병목이 된 전력 이슈를 해결할 블룸에너지를 결합하여, 실질적인 인프라 병목 해소 기업들을 중심으로 하반기 포트폴리오의 강력한 알파(Alpha)를 창출하는 전략입니다.",
+  "updateTime": "2026-12-22 19:58:02",
+  "houseView": "타임폴리오자산운용 수석 매니저 관점에서의 하우스 뷰입니다.\n\n최근 시장의 변동성 확대 국면에 대응하여, 단기 급등했던 섹터에서 차익을 실현하고 **실적 가시성과 주주환원 매력을 겸비한 ‘저평가 밸류업 대형주’ 및 ‘전장·IT 인프라 테크’ 섹터**로 수급을 집중 이동시키고 있습니다. \n\n현대차, 현대모비스, 삼성물산 매수를 통해 정부의 밸류업 정책 수혜와 강력한 주주가치 제고 여력을 확보한 펀더멘털 우량주를 포트폴리오의 든든한 하방 안전판으로 구축했습니다. \n\n동시에 LG이노텍과 LG씨엔에스를 선제 편입함으로써 온디바이스 AI 및 스마트 모빌리티 전환, 기업 디지털 트랜스포메이션(DX) 가속화에 따른 실적 턴어라운드에서 공격적인 알파(Alpha)를 창출하는 투트랙 전략을 실행 중입니다.",
   "topStocks": [
     {
-      "stock": "Micron Technology Inc",
+      "stock": "삼성물산",
       "count": 1,
       "etfs": [
-        "TIME 미국나스닥"
+        "TIME 코스피"
       ],
-      "maxImpact": 32.00999999999999,
+      "maxImpact": 57.089999999999996,
       "type": "증가",
       "isHousePick": false
     },
     {
-      "stock": "Bloom Energy Corp",
+      "stock": "현대모비스",
       "count": 1,
       "etfs": [
-        "TIME 미국나스닥"
+        "TIME 코스피"
       ],
-      "maxImpact": 26.06999999999999,
+      "maxImpact": 36.959999999999994,
       "type": "증가",
       "isHousePick": false
     },
     {
-      "stock": "Advanced Micro Devices Inc",
+      "stock": "LG씨엔에스",
       "count": 1,
       "etfs": [
-        "TIME 미국나스닥"
+        "TIME 코스피"
       ],
-      "maxImpact": 23.760000000000005,
-      "type": "증가",
+      "maxImpact": 24.09,
+      "type": "신규",
       "isHousePick": false
     },
     {
-      "stock": "Broadcom Inc",
+      "stock": "LG이노텍",
       "count": 1,
       "etfs": [
-        "TIME 미국나스닥"
+        "TIME 코스피"
       ],
-      "maxImpact": 18.809999999999988,
-      "type": "증가",
+      "maxImpact": 23.759999999999998,
+      "type": "신규",
       "isHousePick": false
     },
     {
-      "stock": "QUALCOMM Inc",
+      "stock": "현대차",
       "count": 1,
       "etfs": [
-        "TIME 미국나스닥"
+        "TIME 코스피"
       ],
-      "maxImpact": 1.6500000000000015,
+      "maxImpact": 12.540000000000004,
       "type": "증가",
       "isHousePick": false
     }
@@ -56,25 +56,194 @@
   "etfs": [
     {
       "name": "TIME 코스피",
-      "changes": [],
+      "changes": [
+        {
+          "stock": "삼성물산",
+          "type": "증가",
+          "weightChange": "+1.73%p",
+          "impactScore": 57.089999999999996,
+          "subdetail": "+100주 매수",
+          "qtyChange": 100,
+          "etfName": "TIME 코스피",
+          "consecutiveDays": 1,
+          "aiReason": "정부 밸류업 정책에 따른 자사주 소각 등 주주환원 확대 기대감과 안정적인 배당 매력이 부각되어 비중을 확대했습니다.",
+          "sector": "지주",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "포스코인터내셔널",
+          "type": "전량매도",
+          "weightChange": "-1.49%p",
+          "impactScore": 49.17,
+          "subdetail": "🚨 포트폴리오 제외",
+          "qtyChange": 549,
+          "etfName": "TIME 코스피",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "상사",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "현대모비스",
+          "type": "증가",
+          "weightChange": "+1.12%p",
+          "impactScore": 36.959999999999994,
+          "subdetail": "+45주 매수",
+          "qtyChange": 45,
+          "etfName": "TIME 코스피",
+          "consecutiveDays": 1,
+          "aiReason": "전동화 사업부 적자 축소와 주주가치 제고 중심의 밸류업 정책 발표로 중장기 리레이팅이 기대되어 매수했습니다.",
+          "sector": "자동차부품",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "신한지주",
+          "type": "전량매도",
+          "weightChange": "-0.88%p",
+          "impactScore": 29.04,
+          "subdetail": "🚨 포트폴리오 제외",
+          "qtyChange": 197,
+          "etfName": "TIME 코스피",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "금융",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "LG씨엔에스",
+          "type": "신규",
+          "weightChange": "+0.73%p",
+          "impactScore": 24.09,
+          "subdetail": "초기 물량 편입",
+          "qtyChange": 140,
+          "etfName": "TIME 코스피",
+          "consecutiveDays": 1,
+          "aiReason": "생성형 AI 및 클라우드 중심의 디지털 전환 수요 증가와 상장 추진에 따른 가치 재평가를 기대하고 신규 편입했습니다.",
+          "sector": "IT서비스",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "LG이노텍",
+          "type": "신규",
+          "weightChange": "+0.72%p",
+          "impactScore": 23.759999999999998,
+          "subdetail": "초기 물량 편입",
+          "qtyChange": 40,
+          "etfName": "TIME 코스피",
+          "consecutiveDays": 1,
+          "aiReason": "애플 인텔리전스 도입에 따른 아이폰 신제품 교체 수요 확대와 고부가 카메라 모듈 공급 수혜를 노려 신규 매수했습니다.",
+          "sector": "전자부품",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "LG",
+          "type": "전량매도",
+          "weightChange": "-0.61%p",
+          "impactScore": 20.13,
+          "subdetail": "🚨 포트폴리오 제외",
+          "qtyChange": 110,
+          "etfName": "TIME 코스피",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "IT서비스",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "셀트리온",
+          "type": "축소",
+          "weightChange": "-0.53%p",
+          "impactScore": 17.49,
+          "subdetail": "40주 매도",
+          "qtyChange": 40,
+          "etfName": "TIME 코스피",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "헬스케어",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "GS",
+          "type": "축소",
+          "weightChange": "-0.53%p",
+          "impactScore": 17.49,
+          "subdetail": "136주 매도",
+          "qtyChange": 136,
+          "etfName": "TIME 코스피",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "에너지",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "메리츠금융지주",
+          "type": "축소",
+          "weightChange": "-0.48%p",
+          "impactScore": 15.839999999999996,
+          "subdetail": "68주 매도",
+          "qtyChange": 68,
+          "etfName": "TIME 코스피",
+          "consecutiveDays": 0,
+          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+          "sector": "금융",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "현대차",
+          "type": "증가",
+          "weightChange": "+0.38%p",
+          "impactScore": 12.540000000000004,
+          "subdetail": "+12주 매수",
+          "qtyChange": 12,
+          "etfName": "TIME 코스피",
+          "consecutiveDays": 1,
+          "aiReason": "하이브리드 중심의 견조한 실적과 대규모 자사주 매입 및 인도 법인 IPO 모멘텀을 반영해 매수했습니다.",
+          "sector": "자동차",
+          "etfCount": 1,
+          "isHousePick": false
+        },
+        {
+          "stock": "삼성생명",
+          "type": "증가",
+          "weightChange": "+0.36%p",
+          "impactScore": 11.880000000000003,
+          "subdetail": "+20주 매수",
+          "qtyChange": 20,
+          "etfName": "TIME 코스피",
+          "consecutiveDays": 1,
+          "aiReason": "안정적인 자본비율(K-ICS) 기반의 배당 매력과 지분 가치 부각에 따른 주가 방어력을 보고 비중을 늘렸습니다.",
+          "sector": "보험",
+          "etfCount": 1,
+          "isHousePick": false
+        }
+      ],
       "topHoldings": [
         "삼성전자",
         "SK하이닉스",
         "삼성에스디에스",
-        "KB금융"
+        "삼성물산"
       ],
-      "strategy": "AI 메모리 슈퍼사이클의 정점에 선 반도체 대형주와 엔터프라이즈 AI 모멘텀을 선점하고, 밸류업 정책의 실질적 수혜를 받는 리딩 금융주를 결합해 지수 견인력과 하방 안정성을 동시에 확보하는 투트랙 전략입니다."
+      "strategy": "AI 반도체 사이클을 주도하는 반도체 투톱 비중을 극대화하는 동시에, 지배구조 개편과 밸류업 수혜가 기대되는 삼성그룹 핵심 지주·IT 서비스주를 오버웨이트하여 대형주 장세에서 지수 대비 초과 탄력성을 확보하는 전략입니다."
     },
     {
       "name": "TIME 코리아배당",
       "changes": [],
       "topHoldings": [
         "SK하이닉스",
+        "삼성전자우",
         "KB금융",
-        "우리금융지주",
-        "삼성전자우"
+        "우리금융지주"
       ],
-      "strategy": "단순 고배당주 편입이라는 정적 프레임을 깨고, 밸류업의 핵심인 저PBR 금융지주와 막대한 현금흐름으로 주주환원 확대가 기대되는 테크 주도주(SK하이닉스 등)를 결합하여 배당수익과 자본차익(Capital Gain)을 동시에 극대화합니다."
+      "strategy": "전통적인 고배당·주주환원 대표주인 금융지주로 하방 안정성을 구축하고, 실적 턴어라운드 기반의 자본차익과 배당 확대를 동시에 노릴 수 있는 IT 대형주를 적극 편입하는 '배당성장 및 토탈리턴(Total Return)' 전략에 집중하고 있습니다."
     },
     {
       "name": "TIME 코스닥",
@@ -85,145 +254,18 @@
         "로보티즈",
         "알테오젠"
       ],
-      "strategy": "지수 내 비중이 큰 2차전지 등을 과감히 덜어내고, AI의 물리적 실체인 '휴머노이드/서비스 로봇'과 기술수출 모멘텀이 입증된 '차세대 바이오 플랫폼'에 압축 투자하여 지수 대비 강력한 고베타 알파를 추구합니다."
+      "strategy": "지수 기여도가 높은 2차전지 등에 얽매이지 않고, 글로벌 빅파마와의 기술수출 모멘텀을 보유한 바이오 플랫폼과 피지컬 AI 개화의 수혜를 직접 받는 로봇 핵심주 등 차세대 주도 섹터에 압축 베팅하는 액티브 전략입니다."
     },
     {
       "name": "TIME 미국나스닥",
-      "changes": [
-        {
-          "stock": "Apple Inc",
-          "type": "축소",
-          "weightChange": "-1.40%p",
-          "impactScore": 46.2,
-          "subdetail": "20주 매도",
-          "qtyChange": 20,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "빅테크",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "Micron Technology Inc",
-          "type": "증가",
-          "weightChange": "+0.97%p",
-          "impactScore": 32.00999999999999,
-          "subdetail": "+6주 매수",
-          "qtyChange": 6,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 1,
-          "aiReason": "HBM 공급 본격화와 메모리 반도체 가격 상승에 따른 실적 턴어라운드 기대감으로 매수했습니다.",
-          "sector": "반도체",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "Amazon.com Inc",
-          "type": "축소",
-          "weightChange": "-0.88%p",
-          "impactScore": 29.039999999999985,
-          "subdetail": "17주 매도",
-          "qtyChange": 17,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "빅테크",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "Bloom Energy Corp",
-          "type": "증가",
-          "weightChange": "+0.79%p",
-          "impactScore": 26.06999999999999,
-          "subdetail": "+14주 매수",
-          "qtyChange": 14,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 1,
-          "aiReason": "AI 데이터센터 증설에 따른 전력 부족 현상으로 고효율 고체산화물 연료전지 수혜가 기대되어 매수했습니다.",
-          "sector": "에너지",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "Advanced Micro Devices Inc",
-          "type": "증가",
-          "weightChange": "+0.72%p",
-          "impactScore": 23.760000000000005,
-          "subdetail": "+6주 매수",
-          "qtyChange": 6,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 1,
-          "aiReason": "차세대 AI 가속기(MI 시리즈) 매출 본격화 및 시장 점유율 확대 전망에 따라 매수했습니다.",
-          "sector": "반도체",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "Broadcom Inc",
-          "type": "증가",
-          "weightChange": "+0.57%p",
-          "impactScore": 18.809999999999988,
-          "subdetail": "+7주 매수",
-          "qtyChange": 7,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 1,
-          "aiReason": "맞춤형 AI ASIC 칩 및 고성능 AI 네트워킹 장비 수요 급증에 따른 구조적 성장을 보고 매수했습니다.",
-          "sector": "반도체",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "Eli Lilly & Co",
-          "type": "축소",
-          "weightChange": "-0.54%p",
-          "impactScore": 17.820000000000004,
-          "subdetail": "2주 매도",
-          "qtyChange": 2,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 0,
-          "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "헬스케어",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "QUALCOMM Inc",
-          "type": "증가",
-          "weightChange": "+0.05%p",
-          "impactScore": 1.6500000000000015,
-          "subdetail": "+1주 매수",
-          "qtyChange": 1,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 1,
-          "aiReason": "스마트폰 온디바이스 AI 칩 탑재 확대와 AI PC용 프로세서 공급 성과를 기대하고 매수했습니다.",
-          "sector": "반도체",
-          "etfCount": 1,
-          "isHousePick": false
-        },
-        {
-          "stock": "Sandisk Corp",
-          "type": "증가",
-          "weightChange": "+0.01%p",
-          "impactScore": 0.329999999999998,
-          "subdetail": "+1주 매수",
-          "qtyChange": 1,
-          "etfName": "TIME 미국나스닥",
-          "consecutiveDays": 1,
-          "aiReason": "AI 서버發 스토리지 수요 폭증 및 낸드(NAND) 플래시 메모리 가격 반등 수혜를 전망하여 매수했습니다.",
-          "sector": "반도체",
-          "etfCount": 1,
-          "isHousePick": false
-        }
-      ],
+      "changes": [],
       "topHoldings": [
         "Bloom Energy Corp",
         "Alphabet Inc",
         "Meta Platforms Inc",
         "Microsoft Corp"
       ],
-      "strategy": "자체 AI 생태계로 현금 창출력을 입증한 메가캡 빅테크(Alphabet, Meta, MSFT)를 코어로 두되, AI 데이터센터 가동의 최대 병목으로 떠오른 독립 전력원(블룸에너지)을 선제적으로 편입해 AI 인프라 확장의 실질적 수혜를 타깃합니다."
+      "strategy": "알파벳, 메타, MS 등 현금창출력이 입증된 빅테크 AI 생태계 중심을 확고히 쥐고 가면서, 최근 AI 데이터센터의 최대 병목으로 부각된 독립형 전력원(블룸에너지)을 공격적으로 편입해 AI 인프라 확장의 넥스트 밸류체인에서 알파를 창출합니다."
     },
     {
       "name": "TIME K컬처",
@@ -234,155 +276,221 @@
         "파마리서치",
         "케어젠"
       ],
-      "strategy": "기존의 K-Pop 기획사 중심 포트폴리오를 넘어 글로벌 수출 호조를 보이는 'K-에스테틱 및 바이오·헬스케어'로 투자 유니버스를 공격적으로 확장함으로써, 엔터 업종의 실적 변동성을 헤지하고 구조적 고성장 섹터의 초과 수익을 포착합니다."
+      "strategy": "기존의 엔터테인먼트에만 국한되지 않고, 글로벌 수출 실적이 가파르게 성장하는 K-의료에스테틱(파마리서치, 케어젠) 및 바이오텍을 과감히 포트폴리오에 편입하여 '글로벌 K-라이프스타일 소비재' 전반의 이익 모멘텀을 극대화하고 있습니다."
     }
   ],
   "allChanges": [
     {
-      "stock": "Bloom Energy Corp",
+      "stock": "삼성물산",
       "type": "증가",
-      "weightChange": "+0.79%p",
-      "impactScore": 26.06999999999999,
-      "subdetail": "+14주 매수",
-      "qtyChange": 14,
-      "etfName": "TIME 미국나스닥",
+      "weightChange": "+1.73%p",
+      "impactScore": 57.089999999999996,
+      "subdetail": "+100주 매수",
+      "qtyChange": 100,
+      "etfName": "TIME 코스피",
       "consecutiveDays": 1,
-      "aiReason": "AI 데이터센터 증설에 따른 전력 부족 현상으로 고효율 고체산화물 연료전지 수혜가 기대되어 매수했습니다.",
+      "aiReason": "정부 밸류업 정책에 따른 자사주 소각 등 주주환원 확대 기대감과 안정적인 배당 매력이 부각되어 비중을 확대했습니다.",
+      "sector": "지주",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "현대모비스",
+      "type": "증가",
+      "weightChange": "+1.12%p",
+      "impactScore": 36.959999999999994,
+      "subdetail": "+45주 매수",
+      "qtyChange": 45,
+      "etfName": "TIME 코스피",
+      "consecutiveDays": 1,
+      "aiReason": "전동화 사업부 적자 축소와 주주가치 제고 중심의 밸류업 정책 발표로 중장기 리레이팅이 기대되어 매수했습니다.",
+      "sector": "자동차부품",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "현대차",
+      "type": "증가",
+      "weightChange": "+0.38%p",
+      "impactScore": 12.540000000000004,
+      "subdetail": "+12주 매수",
+      "qtyChange": 12,
+      "etfName": "TIME 코스피",
+      "consecutiveDays": 1,
+      "aiReason": "하이브리드 중심의 견조한 실적과 대규모 자사주 매입 및 인도 법인 IPO 모멘텀을 반영해 매수했습니다.",
+      "sector": "자동차",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "삼성생명",
+      "type": "증가",
+      "weightChange": "+0.36%p",
+      "impactScore": 11.880000000000003,
+      "subdetail": "+20주 매수",
+      "qtyChange": 20,
+      "etfName": "TIME 코스피",
+      "consecutiveDays": 1,
+      "aiReason": "안정적인 자본비율(K-ICS) 기반의 배당 매력과 지분 가치 부각에 따른 주가 방어력을 보고 비중을 늘렸습니다.",
+      "sector": "보험",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "셀트리온",
+      "type": "축소",
+      "weightChange": "-0.53%p",
+      "impactScore": 17.49,
+      "subdetail": "40주 매도",
+      "qtyChange": 40,
+      "etfName": "TIME 코스피",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "헬스케어",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "메리츠금융지주",
+      "type": "축소",
+      "weightChange": "-0.48%p",
+      "impactScore": 15.839999999999996,
+      "subdetail": "68주 매도",
+      "qtyChange": 68,
+      "etfName": "TIME 코스피",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
+      "sector": "금융",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "LG씨엔에스",
+      "type": "신규",
+      "weightChange": "+0.73%p",
+      "impactScore": 24.09,
+      "subdetail": "초기 물량 편입",
+      "qtyChange": 140,
+      "etfName": "TIME 코스피",
+      "consecutiveDays": 1,
+      "aiReason": "생성형 AI 및 클라우드 중심의 디지털 전환 수요 증가와 상장 추진에 따른 가치 재평가를 기대하고 신규 편입했습니다.",
+      "sector": "IT서비스",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "LG이노텍",
+      "type": "신규",
+      "weightChange": "+0.72%p",
+      "impactScore": 23.759999999999998,
+      "subdetail": "초기 물량 편입",
+      "qtyChange": 40,
+      "etfName": "TIME 코스피",
+      "consecutiveDays": 1,
+      "aiReason": "애플 인텔리전스 도입에 따른 아이폰 신제품 교체 수요 확대와 고부가 카메라 모듈 공급 수혜를 노려 신규 매수했습니다.",
+      "sector": "전자부품",
+      "etfCount": 1,
+      "isHousePick": false
+    },
+    {
+      "stock": "GS",
+      "type": "축소",
+      "weightChange": "-0.53%p",
+      "impactScore": 17.49,
+      "subdetail": "136주 매도",
+      "qtyChange": 136,
+      "etfName": "TIME 코스피",
+      "consecutiveDays": 0,
+      "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
       "sector": "에너지",
       "etfCount": 1,
       "isHousePick": false
     },
     {
-      "stock": "Broadcom Inc",
-      "type": "증가",
-      "weightChange": "+0.57%p",
-      "impactScore": 18.809999999999988,
-      "subdetail": "+7주 매수",
-      "qtyChange": 7,
-      "etfName": "TIME 미국나스닥",
-      "consecutiveDays": 1,
-      "aiReason": "맞춤형 AI ASIC 칩 및 고성능 AI 네트워킹 장비 수요 급증에 따른 구조적 성장을 보고 매수했습니다.",
-      "sector": "반도체",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "Advanced Micro Devices Inc",
-      "type": "증가",
-      "weightChange": "+0.72%p",
-      "impactScore": 23.760000000000005,
-      "subdetail": "+6주 매수",
-      "qtyChange": 6,
-      "etfName": "TIME 미국나스닥",
-      "consecutiveDays": 1,
-      "aiReason": "차세대 AI 가속기(MI 시리즈) 매출 본격화 및 시장 점유율 확대 전망에 따라 매수했습니다.",
-      "sector": "반도체",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "Amazon.com Inc",
-      "type": "축소",
+      "stock": "신한지주",
+      "type": "전량매도",
       "weightChange": "-0.88%p",
-      "impactScore": 29.039999999999985,
-      "subdetail": "17주 매도",
-      "qtyChange": 17,
-      "etfName": "TIME 미국나스닥",
+      "impactScore": 29.04,
+      "subdetail": "🚨 포트폴리오 제외",
+      "qtyChange": 197,
+      "etfName": "TIME 코스피",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "빅테크",
+      "sector": "금융",
       "etfCount": 1,
       "isHousePick": false
     },
     {
-      "stock": "Micron Technology Inc",
-      "type": "증가",
-      "weightChange": "+0.97%p",
-      "impactScore": 32.00999999999999,
-      "subdetail": "+6주 매수",
-      "qtyChange": 6,
-      "etfName": "TIME 미국나스닥",
-      "consecutiveDays": 1,
-      "aiReason": "HBM 공급 본격화와 메모리 반도체 가격 상승에 따른 실적 턴어라운드 기대감으로 매수했습니다.",
-      "sector": "반도체",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "Apple Inc",
-      "type": "축소",
-      "weightChange": "-1.40%p",
-      "impactScore": 46.2,
-      "subdetail": "20주 매도",
-      "qtyChange": 20,
-      "etfName": "TIME 미국나스닥",
+      "stock": "포스코인터내셔널",
+      "type": "전량매도",
+      "weightChange": "-1.49%p",
+      "impactScore": 49.17,
+      "subdetail": "🚨 포트폴리오 제외",
+      "qtyChange": 549,
+      "etfName": "TIME 코스피",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "빅테크",
+      "sector": "상사",
       "etfCount": 1,
       "isHousePick": false
     },
     {
-      "stock": "QUALCOMM Inc",
-      "type": "증가",
-      "weightChange": "+0.05%p",
-      "impactScore": 1.6500000000000015,
-      "subdetail": "+1주 매수",
-      "qtyChange": 1,
-      "etfName": "TIME 미국나스닥",
-      "consecutiveDays": 1,
-      "aiReason": "스마트폰 온디바이스 AI 칩 탑재 확대와 AI PC용 프로세서 공급 성과를 기대하고 매수했습니다.",
-      "sector": "반도체",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "Sandisk Corp",
-      "type": "증가",
-      "weightChange": "+0.01%p",
-      "impactScore": 0.329999999999998,
-      "subdetail": "+1주 매수",
-      "qtyChange": 1,
-      "etfName": "TIME 미국나스닥",
-      "consecutiveDays": 1,
-      "aiReason": "AI 서버發 스토리지 수요 폭증 및 낸드(NAND) 플래시 메모리 가격 반등 수혜를 전망하여 매수했습니다.",
-      "sector": "반도체",
-      "etfCount": 1,
-      "isHousePick": false
-    },
-    {
-      "stock": "Eli Lilly & Co",
-      "type": "축소",
-      "weightChange": "-0.54%p",
-      "impactScore": 17.820000000000004,
-      "subdetail": "2주 매도",
-      "qtyChange": 2,
-      "etfName": "TIME 미국나스닥",
+      "stock": "LG",
+      "type": "전량매도",
+      "weightChange": "-0.61%p",
+      "impactScore": 20.13,
+      "subdetail": "🚨 포트폴리오 제외",
+      "qtyChange": 110,
+      "etfName": "TIME 코스피",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "헬스케어",
+      "sector": "IT서비스",
       "etfCount": 1,
       "isHousePick": false
     }
   ],
   "reportType": "일일",
   "sectorFlow": {
-    "빅테크": {
-      "in": 0,
-      "out": 75.23999999999998
-    },
-    "반도체": {
-      "in": 76.55999999999999,
+    "지주": {
+      "in": 57.089999999999996,
       "out": 0
     },
-    "에너지": {
-      "in": 26.06999999999999,
+    "상사": {
+      "in": 0,
+      "out": 49.17
+    },
+    "자동차부품": {
+      "in": 36.959999999999994,
+      "out": 0
+    },
+    "금융": {
+      "in": 0,
+      "out": 44.879999999999995
+    },
+    "IT서비스": {
+      "in": 24.09,
+      "out": 20.13
+    },
+    "전자부품": {
+      "in": 23.759999999999998,
       "out": 0
     },
     "헬스케어": {
       "in": 0,
-      "out": 17.820000000000004
+      "out": 17.49
+    },
+    "에너지": {
+      "in": 0,
+      "out": 17.49
+    },
+    "자동차": {
+      "in": 12.540000000000004,
+      "out": 0
+    },
+    "보험": {
+      "in": 11.880000000000003,
+      "out": 0
     }
   },
-  "dailyReportHtml": "<div class=\"report-section-title\" style=\"color:var(--accent-blue); font-weight:800;\">📊 일일 핵심 시황 리포트</div><div class=\"report-house-view\" style=\"margin-top:10px;\">당사는 최근 AI 랠리가 특정 주도주를 넘어 생태계 전반으로 확산되는 국면에 진입했다고 판단하여, 수급을 **'차세대 AI 하드웨어 풀스택'**과 이를 뒷받침할 **'데이터센터 전력 인프라'** 섹터로 집중 이동시키고 있습니다. \n\n마이크론, 브로드컴, AMD, 퀄컴을 동시 편입함으로써 메모리(HBM)와 커스텀 칩·네트워킹, 그리고 온디바이스 AI로 다변화되는 반도체 밸류체인의 구조적 성장을 선제적으로 흡수하고자 합니다. \n\n여기에 폭발적인 AI 연산 수요로 가장 큰 병목이 된 전력 이슈를 해결할 블룸에너지를 결합하여, 실질적인 인프라 병목 해소 기업들을 중심으로 하반기 포트폴리오의 강력한 알파(Alpha)를 창출하는 전략입니다.</div>"
+  "dailyReportHtml": "<div class=\"report-section-title\" style=\"color:var(--accent-blue); font-weight:800;\">📊 일일 핵심 시황 리포트</div><div class=\"report-house-view\" style=\"margin-top:10px;\">타임폴리오자산운용 수석 매니저 관점에서의 하우스 뷰입니다.\n\n최근 시장의 변동성 확대 국면에 대응하여, 단기 급등했던 섹터에서 차익을 실현하고 **실적 가시성과 주주환원 매력을 겸비한 ‘저평가 밸류업 대형주’ 및 ‘전장·IT 인프라 테크’ 섹터**로 수급을 집중 이동시키고 있습니다. \n\n현대차, 현대모비스, 삼성물산 매수를 통해 정부의 밸류업 정책 수혜와 강력한 주주가치 제고 여력을 확보한 펀더멘털 우량주를 포트폴리오의 든든한 하방 안전판으로 구축했습니다. \n\n동시에 LG이노텍과 LG씨엔에스를 선제 편입함으로써 온디바이스 AI 및 스마트 모빌리티 전환, 기업 디지털 트랜스포메이션(DX) 가속화에 따른 실적 턴어라운드에서 공격적인 알파(Alpha)를 창출하는 투트랙 전략을 실행 중입니다.</div>"
 }
