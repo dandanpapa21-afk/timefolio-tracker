@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-31 19:58:23",
+  "updateTime": "2027-01-01 19:58:06",
   "houseView": "오늘 포트폴리오 내 유의미한 수급 이동이나 편입/편출 내역이 관찰되지 않았습니다.",
   "topStocks": [],
   "etfs": [
@@ -142,7 +142,7 @@
           "etfName": "TIME 코스피",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "바이오",
+          "sector": "헬스케어",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -170,7 +170,7 @@
           "etfName": "TIME 코스피",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "바이오",
+          "sector": "헬스케어",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -198,7 +198,7 @@
           "etfName": "TIME 코스피",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "전자",
+          "sector": "전기전자",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -212,13 +212,13 @@
           "etfName": "TIME 코스피",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "보험",
+          "sector": "금융",
           "etfCount": 2,
           "isHousePick": false
         }
       ],
       "topHoldings": [],
-      "strategy": "단순 지수 추종을 탈피해 AI 반도체 밸류체인과 글로벌 전력 인프라, K-방산 등 명확한 실적 모멘텀을 보유한 시장 주도 섹터를 선제적으로 오버웨이트(확대 편입)하여 알파를 창출합니다."
+      "strategy": "지수 단순 추종을 탈피해 AI 반도체 밸류체인 및 전력기기·방산 등 글로벌 실적 가시성이 뚜렷한 수출 주도주에 압축 베팅하며, 국면별 발빠른 섹터 로테이션으로 코스피 대비 확실한 초과 알파를 창출합니다."
     },
     {
       "name": "TIME 코리아배당",
@@ -275,7 +275,7 @@
           "etfName": "TIME 코리아배당",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "보험",
+          "sector": "금융",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -435,7 +435,7 @@
         }
       ],
       "topHoldings": [],
-      "strategy": "전통적인 고배당 방어주에 머물지 않고, '기업 밸류업 프로그램' 기조에 맞춰 실질적인 자사주 매입·소각 및 배당 확대 여력이 높은 금융·지주 중심의 '배당성장주'를 압축 선별해 자본차익과 인컴을 동시 추구합니다."
+      "strategy": "단순 고배당주 투자를 지양하고 '기업 밸류업' 프로그램의 실질적 수혜가 예상되는 메이저 금융지주 및 완성차 등 주주환원(자사주 매입·소각) 여력이 구조적으로 확대되는 밸류체인을 선별 오버웨이트합니다."
     },
     {
       "name": "TIME 코스닥",
@@ -450,7 +450,7 @@
           "etfName": "TIME 코스닥",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "바이오",
+          "sector": "헬스케어",
           "etfCount": 2,
           "isHousePick": false
         },
@@ -562,7 +562,7 @@
           "etfName": "TIME 코스닥",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "우주",
+          "sector": "금속",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -590,7 +590,7 @@
           "etfName": "TIME 코스닥",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "바이오",
+          "sector": "헬스케어",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -646,13 +646,13 @@
           "etfName": "TIME 코스닥",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "바이오",
+          "sector": "헬스케어",
           "etfCount": 2,
           "isHousePick": false
         }
       ],
       "topHoldings": [],
-      "strategy": "지수의 구조적 변동성을 역이용하여, 글로벌 기술수출 실적을 입증한 바이오 플랫폼 기업과 차세대 AI 반도체 핵심 소부장(소재·부품·장비) 주도주에 과감히 비중을 집중하는 기동성 있는 포트폴리오를 구사합니다."
+      "strategy": "실적이 부재한 테마주 편입을 지양하고, 기술 수출 성과가 입증된 바이오 텍 및 HBM·온디바이스 AI 핵심 소부장 종목으로 포트폴리오를 압축해 지수 변동성을 방어하고 실적 턴어라운드 프리미엄을 극대화합니다."
     },
     {
       "name": "TIME 미국나스닥",
@@ -667,7 +667,7 @@
           "etfName": "TIME 미국나스닥",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "신재생",
+          "sector": "신재생에너지",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -695,7 +695,7 @@
           "etfName": "TIME 미국나스닥",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "인터넷",
+          "sector": "소비재",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -723,7 +723,7 @@
           "etfName": "TIME 미국나스닥",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "인터넷",
+          "sector": "IT",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -765,7 +765,7 @@
           "etfName": "TIME 미국나스닥",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "인터넷",
+          "sector": "IT",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -793,7 +793,7 @@
           "etfName": "TIME 미국나스닥",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "인공지능",
+          "sector": "소프트웨어",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -821,7 +821,7 @@
           "etfName": "TIME 미국나스닥",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "우주",
+          "sector": "우주항공",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -869,7 +869,7 @@
         }
       ],
       "topHoldings": [],
-      "strategy": "빅테크 단순 분산 투자가 아닌, 막대한 AI 인프라 설비투자(CAPEX)의 직접적 과실을 수취하는 핵심 반도체 및 하드웨어 생태계 최상위 주도주를 선별 오버웨이트하여 빅테크 내 양극화 장세를 적극 공략합니다."
+      "strategy": "나스닥100의 기계적 시총 배분에서 벗어나 AI 밸류체인의 핵심인 하이퍼스케일러와 가속기 반도체 등 실적 모멘텀이 강력한 메가캡에 집중 오버웨이트하여 지수 대비 초과 수익을 확보합니다."
     },
     {
       "name": "TIME K컬처",
@@ -884,7 +884,7 @@
           "etfName": "TIME K컬처",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "의료기기",
+          "sector": "헬스케어",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -912,7 +912,7 @@
           "etfName": "TIME K컬처",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "바이오",
+          "sector": "헬스케어",
           "etfCount": 1,
           "isHousePick": false
         },
@@ -926,7 +926,7 @@
           "etfName": "TIME K컬처",
           "consecutiveDays": 0,
           "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-          "sector": "바이오",
+          "sector": "헬스케어",
           "etfCount": 2,
           "isHousePick": false
         },
@@ -1086,7 +1086,7 @@
         }
       ],
       "topHoldings": [],
-      "strategy": "침체된 기존 엔터·미디어에 얽매이지 않고, 북미와 글로벌 시장에서 전례 없는 수출 폭발력을 증명하고 있는 K-푸드 및 K-인디 뷰티 밸류체인으로 포트폴리오를 기민하게 재편하여 K-소비재의 글로벌 확장에 베팅합니다."
+      "strategy": "변동성이 큰 전통 엔터주에 편중되지 않고, 미국·일본 등 글로벌 침투율이 폭발적으로 확장 중인 K-뷰티(인디브랜드/ODM)와 K-푸드 수출 대장주를 선제적으로 편입하여 구조적 소비 트렌드 성장에 집중합니다."
     }
   ],
   "allChanges": [
@@ -1198,7 +1198,7 @@
       "etfName": "TIME 코스피",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "전자",
+      "sector": "전기전자",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -1268,7 +1268,7 @@
       "etfName": "TIME 코스피",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "보험",
+      "sector": "금융",
       "etfCount": 2,
       "isHousePick": false
     },
@@ -1324,7 +1324,7 @@
       "etfName": "TIME 코스피",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "바이오",
+      "sector": "헬스케어",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -1394,7 +1394,7 @@
       "etfName": "TIME 코스피",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "바이오",
+      "sector": "헬스케어",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -1786,7 +1786,7 @@
       "etfName": "TIME 코리아배당",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "보험",
+      "sector": "금융",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -2444,7 +2444,7 @@
       "etfName": "TIME 코스닥",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "바이오",
+      "sector": "헬스케어",
       "etfCount": 2,
       "isHousePick": false
     },
@@ -2542,7 +2542,7 @@
       "etfName": "TIME 코스닥",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "바이오",
+      "sector": "헬스케어",
       "etfCount": 2,
       "isHousePick": false
     },
@@ -2920,7 +2920,7 @@
       "etfName": "TIME 코스닥",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "우주",
+      "sector": "금속",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -3116,7 +3116,7 @@
       "etfName": "TIME 코스닥",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "바이오",
+      "sector": "헬스케어",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -3158,7 +3158,7 @@
       "etfName": "TIME 미국나스닥",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "신재생",
+      "sector": "신재생에너지",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -3214,7 +3214,7 @@
       "etfName": "TIME 미국나스닥",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "인터넷",
+      "sector": "소비재",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -3284,7 +3284,7 @@
       "etfName": "TIME 미국나스닥",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "인터넷",
+      "sector": "IT",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -3340,7 +3340,7 @@
       "etfName": "TIME 미국나스닥",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "우주",
+      "sector": "우주항공",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -3368,7 +3368,7 @@
       "etfName": "TIME 미국나스닥",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "인터넷",
+      "sector": "IT",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -3620,7 +3620,7 @@
       "etfName": "TIME 미국나스닥",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "인공지능",
+      "sector": "소프트웨어",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -3746,7 +3746,7 @@
       "etfName": "TIME K컬처",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "의료기기",
+      "sector": "헬스케어",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -3774,7 +3774,7 @@
       "etfName": "TIME K컬처",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "바이오",
+      "sector": "헬스케어",
       "etfCount": 1,
       "isHousePick": false
     },
@@ -3788,7 +3788,7 @@
       "etfName": "TIME K컬처",
       "consecutiveDays": 0,
       "aiReason": "단기 급등에 따른 차익 실현 및 비중 조절",
-      "sector": "바이오",
+      "sector": "헬스케어",
       "etfCount": 2,
       "isHousePick": false
     },
@@ -4071,11 +4071,11 @@
     },
     "IT": {
       "in": 0,
-      "out": 200
+      "out": 400
     },
     "금융": {
       "in": 0,
-      "out": 862.34
+      "out": 1014.48
     },
     "자동차": {
       "in": 0,
@@ -4085,21 +4085,17 @@
       "in": 0,
       "out": 432.97999999999996
     },
-    "바이오": {
+    "헬스케어": {
       "in": 0,
-      "out": 559.38
+      "out": 659.38
     },
     "방산": {
       "in": 0,
       "out": 54.11999999999999
     },
-    "전자": {
+    "전기전자": {
       "in": 0,
       "out": 53.129999999999995
-    },
-    "보험": {
-      "in": 0,
-      "out": 152.14
     },
     "건설": {
       "in": 0,
@@ -4111,31 +4107,27 @@
     },
     "소프트웨어": {
       "in": 0,
-      "out": 392.73
+      "out": 492.73
     },
     "통신": {
       "in": 0,
       "out": 97.02
     },
-    "우주": {
+    "금속": {
       "in": 0,
-      "out": 192.72000000000003
+      "out": 94.71000000000001
     },
-    "신재생": {
+    "신재생에너지": {
       "in": 0,
       "out": 100
     },
-    "인터넷": {
-      "in": 0,
-      "out": 300
-    },
-    "인공지능": {
+    "소비재": {
       "in": 0,
       "out": 100
     },
-    "의료기기": {
+    "우주항공": {
       "in": 0,
-      "out": 100
+      "out": 98.01
     },
     "게임": {
       "in": 0,
